@@ -1,0 +1,74 @@
+/*
+ * SPOR NATION — Anatomy figure styles.
+ * One stylesheet for every exported isometric figure. The SVGs carry only
+ * geometry; tokens and paint rules live here so the HTML parser never has to
+ * deal with an inline <style> inside a large inline SVG.
+ */
+.sn-figure {
+	--anatomy-paper: #242b30;
+	--anatomy-face: #2c343a;
+	--anatomy-top: #353f46;
+	--anatomy-shade-0: #171c20;
+	--anatomy-shade-1: #1c2226;
+	--anatomy-shade-2: #22292e;
+	--anatomy-shade-3: #293136;
+	--anatomy-lit-top: #2f3d1a;
+	--anatomy-lit-shade: #222c14;
+	--anatomy-hi: #f5f7f4;
+	--anatomy-mid: #aab5b0;
+	--anatomy-lo: #6b7773;
+	--anatomy-faint: #414b49;
+	--anatomy-lit: #a8dc2e;
+	--anatomy-halo: #000000;
+	--anatomy-halo-opacity: .8;
+	--anatomy-dot: #c6ff3d;
+	--anatomy-red: #ff6b35;
+	--anatomy-weight: .75px;
+}
+.sn-figure .iso-fill { fill: var(--anatomy-paper); stroke: none; }
+.sn-figure .iso-solid[data-lit] > .iso-fill { fill: var(--anatomy-face); }
+.sn-figure .iso-shade[data-shade="0"] { fill: var(--anatomy-shade-0); }
+.sn-figure .iso-shade[data-shade="1"] { fill: var(--anatomy-shade-1); }
+.sn-figure .iso-shade[data-shade="2"] { fill: var(--anatomy-shade-2); }
+.sn-figure .iso-shade[data-shade="3"] { fill: var(--anatomy-shade-3); }
+.sn-figure .iso-top { fill: var(--anatomy-top); }
+.sn-figure .iso-solid[data-lit] > .iso-top { fill: var(--anatomy-lit-top); }
+.sn-figure .iso-solid[data-lit] > .iso-shade { fill: var(--anatomy-lit-shade); }
+.sn-figure .iso-halo { fill: var(--anatomy-halo); stroke: none; filter: blur(9px); opacity: var(--anatomy-halo-opacity); transform: translateY(3px); }
+.sn-figure .iso-line { fill: none; stroke: var(--anatomy-lo); stroke-width: var(--anatomy-weight); stroke-linecap: round; stroke-linejoin: round; }
+.sn-figure .iso-line[data-tone="hi"] { stroke: var(--anatomy-hi); }
+.sn-figure .iso-line[data-tone="mid"] { stroke: var(--anatomy-mid); }
+.sn-figure .iso-line[data-tone="lo"] { stroke: var(--anatomy-lo); }
+.sn-figure .iso-line[data-tone="faint"] { stroke: var(--anatomy-faint); }
+.sn-figure .iso-line[data-tone="lit"] { stroke: var(--anatomy-lit); }
+.sn-figure .iso-line[data-tone="red"] { stroke: var(--anatomy-red); }
+.sn-figure .iso-solid[data-lit] > .iso-edge { stroke: var(--anatomy-lit); }
+.sn-figure .iso-dots circle { fill: var(--anatomy-dot); stroke: none; opacity: .32; }
+.sn-figure .iso-dots[data-tone="hi"] circle { opacity: .85; }
+.sn-figure .iso-dots[data-tone="mid"] circle { opacity: .45; }
+.sn-figure .iso-dots[data-tone="lo"] circle { opacity: .22; }
+.sn-figure .iso-dots[data-tone="faint"] circle { opacity: .12; }
+.sn-figure .iso-face-text { fill: var(--anatomy-mid); font-family: var(--anatomy-mono, ui-monospace, monospace); letter-spacing: .04em; }
+.sn-figure .iso-face-text[data-tone="hi"] { fill: var(--anatomy-hi); }
+.sn-figure .iso-face-text[data-tone="lo"] { fill: var(--anatomy-lo); }
+.sn-figure .iso-face-text[data-tone="lit"] { fill: var(--anatomy-lit); }
+.sn-figure path,
+.sn-figure circle { vector-effect: non-scaling-stroke; }
+
+/* High contrast: paper-white bodies, black ink, no grey tones. */
+html.sn-contrast .sn-figure {
+	--anatomy-paper: #ffffff;
+	--anatomy-face: #ffffff;
+	--anatomy-top: #ffffff;
+	--anatomy-shade-0: #ffffff;
+	--anatomy-shade-1: #ffffff;
+	--anatomy-shade-2: #ffffff;
+	--anatomy-shade-3: #ffffff;
+	--anatomy-hi: #000000;
+	--anatomy-mid: #000000;
+	--anatomy-lo: #000000;
+	--anatomy-faint: #000000;
+	--anatomy-lit: #000000;
+	--anatomy-weight: 1.1px;
+}
+html.sn-contrast .sn-figure .iso-halo { opacity: 0; }

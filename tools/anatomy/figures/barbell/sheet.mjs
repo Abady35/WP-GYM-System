@@ -1,0 +1,35 @@
+export default {
+  page: "barbell-light.html",
+  out: "spor-nation-barbell",
+  views: { rest: {} },
+  reduced: true,
+  layers: ".iso-stage > svg.iso-svg",
+
+  name: "Olympic barbell",
+  title: "Olympic barbell: what a 20 kg bar is made of",
+  number: "SN-01",
+  tagline: "Steel, knurl and collars",
+  question: "What makes a barbell a precision instrument?",
+  lead: "A 20 kg training bar is more than a rod with weights on the ends. Three knurled zones mark the centre and two-handed grips, two collars lock four plated discs in place, and each disc carries a raised hub, a rim groove and a bolt circle. The stand underneath carries a ruler and a weighing dial that reads the bar's own mass.",
+  quote: "20 kg bar · 300 kg capacity",
+  numbers: [
+    ["20", "kg", "bar mass"],
+    ["300", "kg", "rated capacity"],
+    ["3", "zones", "knurled grip"],
+    ["4", "plates", "on the two sleeves"],
+    ["8", "bolts", "per plate circle"],
+  ],
+  spec: [
+    ["Bar", "20 kg chrome steel"],
+    ["Capacity", "300 kg"],
+    ["Grip", "Three knurled zones"],
+    ["Collars", "Two with thumbscrews"],
+    ["Stand", "Ruler, label and weighing dial"],
+  ],
+  why: {
+    title: "Why weigh the bar?",
+    text: "The dial on the stand reads the bar alone, before any plates are added. That number is the constant every lifter starts from: whatever is loaded on top is added to it.",
+  },
+  parts: [],
+  main: { view: "rest" },
+};

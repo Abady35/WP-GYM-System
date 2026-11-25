@@ -1,0 +1,171 @@
+/**
+ * Gutenberg editor styles for SPOR NATION.
+ *
+ * Keeps the block editor close to the front end so page content written in the
+ * admin looks the same after publishing.
+ */
+
+:root {
+	--sn-bg: #0b0d0f;
+	--sn-bg-2: #111417;
+	--sn-bg-3: #171b1f;
+	--sn-text: #eef2ef;
+	--sn-muted: #8b948f;
+	--sn-lime: #c6ff3d;
+	--sn-orange: #ff6b35;
+	--sn-line: rgba(255, 255, 255, 0.09);
+	--sn-font-display: "Bebas Neue", Impact, sans-serif;
+	--sn-font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.editor-styles-wrapper {
+	background: var(--sn-bg);
+	color: var(--sn-text);
+	font-family: var(--sn-font-body);
+	font-size: 17px;
+	line-height: 1.72;
+}
+
+.editor-styles-wrapper .wp-block {
+	max-width: 860px;
+}
+
+.editor-styles-wrapper .wp-block[data-align="wide"],
+.editor-styles-wrapper .wp-block.alignwide {
+	max-width: 1240px;
+}
+
+.editor-styles-wrapper .wp-block[data-align="full"],
+.editor-styles-wrapper .wp-block.alignfull {
+	max-width: none;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+	font-family: var(--sn-font-display);
+	font-weight: 400;
+	letter-spacing: 0.015em;
+	line-height: 0.95;
+	text-transform: uppercase;
+	color: var(--sn-text);
+}
+
+.editor-styles-wrapper h1 { font-size: clamp(3rem, 8vw, 6rem); }
+.editor-styles-wrapper h2 { font-size: clamp(2.2rem, 4vw, 3.4rem); margin: 1.2em 0 0.4em; }
+.editor-styles-wrapper h3 { font-size: 1.9rem; margin: 1.1em 0 0.4em; }
+.editor-styles-wrapper h4 { font-size: 1.5rem; }
+
+.editor-styles-wrapper p,
+.editor-styles-wrapper li {
+	color: #c8cecb;
+}
+
+.editor-styles-wrapper a {
+	color: var(--sn-lime);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.editor-styles-wrapper strong { color: #fff; }
+
+.editor-styles-wrapper .sn-eyebrow,
+.editor-styles-wrapper .wp-block-paragraph.sn-eyebrow {
+	margin: 0 0 10px;
+	color: var(--sn-lime);
+	font-family: var(--sn-font-body);
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+}
+
+.editor-styles-wrapper blockquote {
+	margin: 1.6em 0;
+	padding: 18px 22px;
+	border-left: 2px solid var(--sn-lime);
+	background: rgba(198, 255, 61, 0.08);
+	font-size: 1.05rem;
+	font-style: italic;
+	color: var(--sn-text);
+}
+
+.editor-styles-wrapper blockquote cite {
+	display: block;
+	margin-top: 8px;
+	color: var(--sn-muted);
+	font-size: 0.78rem;
+	font-style: normal;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.editor-styles-wrapper ul,
+.editor-styles-wrapper ol {
+	padding-left: 1.2em;
+}
+
+.editor-styles-wrapper li::marker { color: var(--sn-lime); }
+
+.editor-styles-wrapper hr {
+	margin: 2.2em 0;
+	border: 0;
+	border-top: 1px solid var(--sn-line);
+}
+
+.editor-styles-wrapper img { border-radius: 12px; }
+
+.editor-styles-wrapper .wp-block-button__link {
+	padding: 13px 22px;
+	border: 1px solid var(--sn-lime);
+	border-radius: 7px;
+	background: var(--sn-lime);
+	color: #0b0d0f;
+	font-family: var(--sn-font-body);
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+.editor-styles-wrapper .wp-block-button.is-style-outline .wp-block-button__link {
+	background: transparent;
+	color: var(--sn-text);
+	border-color: rgba(255, 255, 255, 0.25);
+}
+
+.editor-styles-wrapper .wp-block-table table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.editor-styles-wrapper .wp-block-table th,
+.editor-styles-wrapper .wp-block-table td {
+	padding: 11px 14px;
+	border: 1px solid var(--sn-line);
+	font-size: 0.9rem;
+	text-align: left;
+}
+
+.editor-styles-wrapper .wp-block-table th {
+	background: var(--sn-bg-2);
+	color: var(--sn-lime);
+	font-size: 0.7rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.editor-styles-wrapper .sn-panel,
+.editor-styles-wrapper .sn-pricing,
+.editor-styles-wrapper .sn-cta-band {
+	border: 1px solid var(--sn-line);
+	border-radius: 16px;
+	padding: 26px;
+	background: var(--sn-bg-2);
+}
+
+.editor-styles-wrapper .sn-accent { color: var(--sn-lime); }

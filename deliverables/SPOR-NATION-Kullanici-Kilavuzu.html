@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPOR NATION — Sistem Kullanım Kılavuzu</title>
+<style>
+	:root{
+		--ink:#0b0d0f; --ink-2:#15191d; --line:#2a3138; --paper:#ffffff;
+		--muted:#5b6670; --lime:#b7ef2f; --lime-ink:#1d2a00; --orange:#ff6b35;
+		--soft:#f5f7f2; --soft-2:#eef2e6;
+	}
+	*{box-sizing:border-box}
+	html{scroll-behavior:smooth}
+	body{
+		margin:0; background:var(--soft); color:var(--ink);
+		font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+		font-size:15px; line-height:1.65;
+	}
+	a{color:#0f6f4a}
+	.page{max-width:980px;margin:0 auto;background:var(--paper);box-shadow:0 10px 40px rgba(0,0,0,.08)}
+	/* Cover */
+	.cover{
+		position:relative;background:var(--ink);color:#fff;padding:70px 64px 60px;overflow:hidden;
+	}
+	.cover:before{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;
+		background:radial-gradient(circle,rgba(183,239,47,.55),rgba(183,239,47,0) 62%)}
+	.cover:after{content:"";position:absolute;left:-120px;bottom:-160px;width:360px;height:360px;border-radius:50%;
+		background:radial-gradient(circle,rgba(255,107,53,.4),rgba(255,107,53,0) 60%)}
+	.brand{position:relative;z-index:1;font-size:15px;letter-spacing:.42em;font-weight:700;color:var(--lime)}
+	.brand span{color:#fff}
+	.cover h1{position:relative;z-index:1;font-size:52px;line-height:1.02;margin:26px 0 16px;font-weight:800;letter-spacing:-.02em}
+	.cover h1 em{font-style:normal;color:var(--lime)}
+	.cover p{position:relative;z-index:1;max-width:620px;color:#c9d2d9;font-size:17px;margin:0 0 34px}
+	.cover-meta{position:relative;z-index:1;display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+	.cover-meta div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 18px}
+	.cover-meta b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9aa7b1;font-weight:600}
+	.cover-meta span{font-size:15px;font-weight:600}
+	.content{padding:46px 64px 70px}
+	/* TOC */
+	.toc{background:var(--soft);border:1px solid var(--soft-2);border-radius:16px;padding:26px 30px;margin:0 0 46px}
+	.toc h2{margin:0 0 14px;font-size:20px;letter-spacing:.02em}
+	.toc ol{margin:0;padding-left:20px;columns:2;column-gap:44px}
+	.toc li{margin:4px 0;break-inside:avoid}
+	.toc a{text-decoration:none;color:var(--ink)}
+	.toc a:hover{color:#0f6f4a;text-decoration:underline}
+	/* Headings */
+	h2.sec{font-size:30px;line-height:1.15;margin:54px 0 8px;padding-top:10px;letter-spacing:-.01em}
+	h2.sec .num{color:#0f6f4a;font-weight:800}
+	h3{font-size:20px;margin:34px 0 8px;letter-spacing:-.01em}
+	h4{font-size:16px;margin:22px 0 6px}
+	p{margin:8px 0 12px}
+	ul,ol{margin:8px 0 14px;padding-left:24px}
+	li{margin:4px 0}
+	.lead{font-size:17px;color:var(--muted)}
+	.rule{height:3px;width:64px;background:var(--lime);border-radius:3px;margin:10px 0 22px}
+	/* Callouts */
+	.note,.warn,.tip{border-radius:12px;padding:14px 18px;margin:16px 0;border-left:4px solid}
+	.note{background:#eef6ff;border-color:#3b82f6}
+	.warn{background:#fff4ec;border-color:var(--orange)}
+	.tip{background:var(--soft-2);border-color:#6a9b00}
+	.note b,.warn b,.tip b{letter-spacing:.02em}
+	/* Tables */
+	table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:14px}
+	th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid #e4e8e1}
+	th{background:var(--soft-2);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#3b4a33}
+	tr:nth-child(even) td{background:#fbfcf9}
+	code,kbd{background:#eef1ea;border:1px solid #dfe5d6;border-radius:5px;padding:1px 6px;font-size:13px;font-family:Consolas,"Courier New",monospace}
+	kbd{background:#1b1f23;color:#fff;border-color:#1b1f23;padding:2px 7px;font-size:12px}
+	pre{background:#12161a;color:#dfe8d2;padding:16px 18px;border-radius:12px;overflow:auto;font-size:12.5px;line-height:1.5}
+	pre code{background:none;border:0;color:inherit;padding:0}
+	/* Figures */
+	figure{margin:20px 0 26px;break-inside:avoid}
+	.shot{border:1px solid #dfe5d6;border-radius:14px;overflow:hidden;background:#0b0d0f;box-shadow:0 6px 22px rgba(0,0,0,.10)}
+	.shot img{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;object-position:top}
+	figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+	figcaption b{color:var(--ink)}
+	.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+	.grid2 figure{margin:0}
+	.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 26px}
+	.kpi div{background:var(--ink);color:#fff;border-radius:14px;padding:16px 16px 14px}
+	.kpi b{display:block;color:var(--lime);font-size:26px;line-height:1.1}
+	.kpi span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#aeb9c1}
+	.badge{display:inline-block;background:var(--lime);color:var(--lime-ink);border-radius:999px;padding:2px 10px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+	.steps{counter-reset:s;list-style:none;padding:0;margin:16px 0}
+	.steps li{position:relative;padding:10px 0 10px 46px;border-bottom:1px dashed #dfe5d6}
+	.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:9px;width:30px;height:30px;border-radius:50%;
+		background:var(--ink);color:var(--lime);display:grid;place-items:center;font-weight:800;font-size:13px}
+	.steps li:last-child{border-bottom:0}
+	.footer-guide{margin-top:56px;padding-top:22px;border-top:1px solid #e4e8e1;color:var(--muted);font-size:12.5px}
+	.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+	.small{font-size:13px;color:var(--muted)}
+	.nowrap{white-space:nowrap}
+	@media (max-width:820px){
+		.content,.cover{padding-left:26px;padding-right:26px}
+		.toc ol{columns:1}
+		.grid2,.two-col,.kpi{grid-template-columns:1fr}
+		.cover h1{font-size:38px}
+	}
+	@media print{
+		body{background:#fff;font-size:11.5pt}
+		.page{box-shadow:none;max-width:none}
+		.cover{padding:48px 40px}
+		.content{padding:26px 40px 40px}
+		h2.sec{break-before:page;margin-top:0}
+		h2.sec:first-of-type{break-before:auto}
+		h3,h4{break-after:avoid}
+		figure,.note,.warn,.tip,table{break-inside:avoid}
+		.shot img{max-height:340px}
+		.toc{break-after:page}
+		a{color:inherit;text-decoration:none}
+		@page{margin:16mm 14mm}
+	}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ============================ COVER ============================ -->
+<header class="cover">
+	<div class="brand">SPOR <span>NATION</span></div>
+	<h1>Sistem<br><em>Kullanım Kılavuzu</em></h1>
+	<p>Spor kompleksi web sitesi, üyelik, PT randevu ve salon rezervasyon sisteminin yönetici el kitabı. Tüm içerik ve antrenman verileri WordPress panelinden kod yazmadan yönetilir.</p>
+	<div class="cover-meta">
+		<div><b>Proje</b><span>SPOR NATION Spor Kompleksi</span></div>
+		<div><b>Sürüm</b><span>1.1 · Kasım 2026</span></div>
+		<div><b>Altyapı</b><span>WordPress 7.1 · PHP 8.3 · MariaDB 10.4</span></div>
+		<div><b>Diller</b><span>Türkçe arayüz ve içerik</span></div>
+	</div>
+</header>
+
+<main class="content">
+
+<!-- ============================ TOC ============================ -->
+<nav class="toc" aria-label="İçindekiler">
+	<h2>İçindekiler</h2>
+	<ol>
+		<li><a href="#s1">Sistem hakkında</a></li>
+		<li><a href="#s2">Kurulum ve yönetici girişi</a></li>
+		<li><a href="#s3">İçerik yönetimi</a></li>
+		<li><a href="#s4">PT randevu ve salon rezervasyonu</a></li>
+		<li><a href="#s5">Üye yönetimi</a></li>
+		<li><a href="#s6">Site ayarları</a></li>
+		<li><a href="#s7">Kurulum aracı ve örnek içerik</a></li>
+		<li><a href="#s8">3B ekipman deneyimi</a></li>
+		<li><a href="#s9">Erişilebilirlik</a></li>
+		<li><a href="#s10">Sayfa kısa kodları</a></li>
+		<li><a href="#s11">Teknik bilgiler ve veritabanı</a></li>
+		<li><a href="#s12">Teslim dosyaları ve yedekleme</a></li>
+		<li><a href="#s13">Sorun giderme</a></li>
+		<li><a href="#s14">Rubrik eşleştirmesi</a></li>
+		<li><a href="#s15">Bildirimler, e-posta ve iletişim formu</a></li>
+	</ol>
+</nav>
+
+<!-- ============================ 1 ============================ -->
+<h2 class="sec" id="s1"><span class="num">01.</span> Sistem hakkında</h2>
+<div class="rule"></div>
+<p class="lead">SPOR NATION, tek bir spor kompleksinin tüm dijital ihtiyaçlarını karşılayan özel geliştirilmiş bir WordPress sitesidir. Hazır tema veya hazır rezervasyon eklentisi kullanılmamıştır; tema ve işlevler tamamen bu proje için yazılmıştır.</p>
+
+<div class="kpi">
+	<div><b>4</b><span>Eğitmen</span></div>
+	<div><b>6</b><span>Program</span></div>
+	<div><b>6</b><span>Paket</span></div>
+	<div><b>4</b><span>Salon</span></div>
+</div>
+
+<p>Site üç ana katmandan oluşur:</p>
+<table>
+	<tr><th>Katman</th><th>Ad</th><th>Görevi</th></tr>
+	<tr><td>Tema</td><td><code>spor-nation</code></td><td>Tasarım, şablonlar, 3B sahneler, erişilebilirlik araç çubuğu ve ön yüz deneyimi.</td></tr>
+	<tr><td>Eklenti</td><td><code>spor-nation-core</code></td><td>İçerik türleri, randevu motoru, üyelik, yönetim ekranları, ayarlar ve örnek içerik.</td></tr>
+	<tr><td>Veritabanı</td><td><code>spor_nationdb</code></td><td>WordPress tabloları + randevu, müsaitlik ve üye paketi tabloları.</td></tr>
+</table>
+
+<figure>
+	<div class="shot"><img src="screenshots/site-anasayfa.jpg" alt="SPOR NATION ana sayfa: tipografik hero ve 3B ekipman vitrini"></div>
+	<figcaption><b>Şekil 1.</b> Ana sayfa. Hero alanı tipografi ve marka ışımasıyla kurgulanmıştır; altında programlar, 3B ekipman vitrini, paketler, eğitmenler ve salonlar yer alır.</figcaption>
+</figure>
+
+<h3>Öne çıkan özellikler</h3>
+<ul>
+	<li><b>Üyelik sistemi:</b> kayıt, giriş, profil, randevu geçmişi ve paket kredileri.</li>
+	<li><b>PT randevusu:</b> eğitmen seçimi, haftalık müsaitlik takvimi, program/paket seçimi, yönetim onayı.</li>
+	<li><b>Salon rezervasyonu:</b> saatlik dilimler (08:00–22:00), hakem hizmeti, yönetim onayı.</li>
+	<li><b>3B ekipman:</b> Three.js ve PBR malzemelerle üretilmiş altı gerçekçi model; sürükle, döndür, yakınlaştır. Hero alanında 3B bulunmaz.</li>
+	<li><b>Erişilebilirlik:</b> klavye gezinmesi, kontrast modu, üç kademeli metin boyutu, “içeriğe geç” bağlantısı, ARIA etiketleri.</li>
+	<li><b>Bildirimler:</b> üyelik başlatma/güncelleme ve bitiş hatırlatmaları; uygulama içi bildirim merkezi + HTML e-posta.</li>
+	<li><b>İletişim formu:</b> ön yüzden gönderilen mesajlar veritabanına kaydedilir ve yönetici e-posta adresine iletilir.</li>
+	<li><b>Yönetim paneli:</b> Panel, Randevular, Üyeler, Bildirimler, Mesajlar, Ayarlar ve Kurulum ekranları.</li>
+</ul>
+
+<div class="tip"><b>Önemli:</b> Bu kılavuzdaki tüm işlemler WordPress yönetim panelinden yapılır. Herhangi bir dosyaya kod yazmanız gerekmez.</div>
+
+<!-- ============================ 2 ============================ -->
+<h2 class="sec" id="s2"><span class="num">02.</span> Kurulum ve yönetici girişi</h2>
+<div class="rule"></div>
+
+<h3>2.1 Mevcut çalışma ortamı</h3>
+<p>Proje bu teslimde çalışır durumda gelir. Adresler ve hesaplar:</p>
+<table>
+	<tr><th>Öğe</th><th>Değer</th></tr>
+	<tr><td>Site adresi</td><td><code>http://localhost/spor_nation/gym_system</code></td></tr>
+	<tr><td>Yönetim paneli</td><td><code>http://localhost/spor_nation/gym_system/wp-admin</code></td></tr>
+	<tr><td>Yönetici kullanıcı</td><td><code>admin</code></td></tr>
+	<tr><td>Yönetici şifre</td><td><code>SporNation!2026</code></td></tr>
+	<tr><td>Yönetici e-posta</td><td><code>admin@spornation.local</code></td></tr>
+	<tr><td>Demo üye</td><td><code>uye@spornation.local</code> / <code>Uye!2026</code></td></tr>
+	<tr><td>Veritabanı</td><td><code>spor_nationdb</code> (MariaDB, kullanıcı <code>root</code>)</td></tr>
+</table>
+
+<div class="warn"><b>Güvenlik:</b> Bu hesaplar yerel/demo ortam içindir. Siteyi gerçek bir sunucuya taşırsanız yönetici şifresini ve veritabanı kullanıcı bilgilerini mutlaka değiştirin.</div>
+
+<h3>2.2 Veritabanını içe aktarma</h3>
+<p>Teslim paketindeki <code>spor-nation-database.sql</code> dosyası, sitenin tüm içeriğini ve tablolarını içerir. Yeni bir sunucuda kurulum için:</p>
+<ol class="steps">
+	<li>Boş bir <code>spor_nationdb</code> veritabanı oluşturun (utf8mb4).</li>
+	<li><code>spor-nation-database.sql</code> dosyasını phpMyAdmin veya <code>mysql</code> ile içe aktarın.</li>
+	<li><code>wp-config.php</code> içindeki <code>DB_NAME</code>, <code>DB_USER</code>, <code>DB_PASSWORD</code> ve <code>DB_HOST</code> değerlerini sunucunuza göre güncelleyin.</li>
+	<li>Kalıcı bağlantılar bozulursa <b>Ayarlar → Kalıcı Bağlantılar</b> ekranından “Kaydet”e basın.</li>
+</ol>
+<div class="note"><b>Not:</b> WordPress klasörü <code>spor-nation-wordpress.zip</code> içinde tam olarak gelir. XML dışa aktarımı (<code>spor-nation-export-000.xml</code>) ise içeriği başka bir WordPress kurulumuna taşımak içindir; tema ve eklenti ayrıca kurulmalıdır.</div>
+
+<h3>2.3 Yönetici girişi</h3>
+<ol class="steps">
+	<li>Tarayıcıda <code>/wp-admin</code> adresini açın.</li>
+	<li>Kullanıcı adı <code>admin</code>, şifre <code>SporNation!2026</code> ile giriş yapın.</li>
+	<li>Sol menüde <b>SPOR NATION</b> başlığını göreceksiniz: Panel, Randevular, Üyeler, Ayarlar, Kurulum.</li>
+</ol>
+<div class="tip"><b>İpucu:</b> Üyeler site üzerindeki <b>Giriş</b> sayfasını kullanır. Yönetici de isterse <code>/giris/</code> formundan giriş yapıp panele geçebilir.</div>
+
+<h3>2.4 Panel turu</h3>
+<p><b>SPOR NATION → Panel</b> ekranı, sitenin özetini gösterir: üye sayısı, bekleyen randevular, salonlar ve hızlı erişim kartları.</p>
+<figure>
+	<div class="shot"><img src="screenshots/admin-panel.jpg" alt="SPOR NATION yönetim paneli özet ekranı"></div>
+	<figcaption><b>Şekil 2.</b> Yönetim paneli. Üye, randevu ve içerik sayıları tek bakışta görülür.</figcaption>
+</figure>
+
+<!-- ============================ 3 ============================ -->
+<h2 class="sec" id="s3"><span class="num">03.</span> İçerik yönetimi</h2>
+<div class="rule"></div>
+<p class="lead">Sitedeki tüm metin, görsel ve antrenman bilgisi WordPress’in standart düzenleyicisiyle yönetilir. Özel içerik türleri sol menüde ayrı başlıklar olarak görünür.</p>
+
+<h3>3.1 Sayfalar ve menüler</h3>
+<p>Sayfalar <b>Sayfalar → Tüm Sayfalar</b> altından düzenlenir. Sayfa içeriği Gutenberg bloklarıyla veya kısa kodlarla oluşturulur. Menü <b>Görünüm → Menüler</b> ekranından yönetilir.</p>
+<figure>
+	<div class="shot"><img src="screenshots/admin-menu.jpg" alt="WordPress menü yönetimi ekranı"></div>
+	<figcaption><b>Şekil 3.</b> Menü yönetimi. Ana menü ve alt bilgi menüsü ayrı ayrı düzenlenebilir.</figcaption>
+</figure>
+<p>Hazır sayfalar: Ana Sayfa, Üyelik, Tesis, Hakkımızda, İletişim, Giriş, Üye Ol, Hesabım, PT Randevusu, Salon Rezervasyonu, Erişilebilirlik, Üyelik Koşulları ve KVKK Aydınlatma Metni.</p>
+
+<h3>3.2 Eğitmenler</h3>
+<p><b>Eğitmenler → Yeni Ekle</b> ile yeni eğitmen oluşturun. Başlık alanına eğitmenin adını, büyük metin alanına biyografisini yazın. Sağ taraftaki <b>Öne Çıkan Görsel</b> alanına fotoğrafı ekleyin.</p>
+<h4>“Eğitmen Bilgileri” kutusu</h4>
+<table>
+	<tr><th>Alan</th><th>Açıklama</th></tr>
+	<tr><td>Rol</td><td>Örn. “Baş Antrenör”, “Pilates ve Mobilite Uzmanı”.</td></tr>
+	<tr><td>Deneyim</td><td>Örn. “12 yıl”.</td></tr>
+	<tr><td>E-posta / Telefon</td><td>İletişim bilgileri; ön yüzde gösterilir.</td></tr>
+	<tr><td>Uzmanlık</td><td>Virgülle ayrılmış etiketler: “Kuvvet, Powerlifting, Kondisyon”.</td></tr>
+	<tr><td>Alıntı</td><td>Profil sayfasındaki kısa motto.</td></tr>
+	<tr><td>Programlar</td><td>Eğitmenin verdiği programları işaretleyin. Bu ilişki hem eğitmen hem program sayfasında otomatik listelenir.</td></tr>
+	<tr><td>Galeri</td><td>Ek fotoğraflar (Medya Kitaplığı’ndan).</td></tr>
+</table>
+<h4>“Haftalık Müsaitlik” kutusu</h4>
+<p>Her satırda gün, başlangıç ve bitiş saati seçilir. Bu satırlar PT randevu formundaki uygun saatleri üretir. Örnek: Pazartesi 09:00–13:00 ve 17:00–21:00 ayrı satırlar olarak girilir.</p>
+<h4>“Sertifikalar” kutusu</h4>
+<p>Sertifika adı, yıl ve isteğe bağlı dosya (PDF/görsel) eklenir. Profil sayfasında liste hâlinde gösterilir.</p>
+<figure>
+	<div class="shot"><img src="screenshots/admin-egitmen-duzenle.jpg" alt="Eğitmen düzenleme ekranı"></div>
+	<figcaption><b>Şekil 4.</b> Eğitmen düzenleme. Bilgiler, müsaitlik ve sertifikalar aynı ekranda yönetilir.</figcaption>
+</figure>
+<figure>
+	<div class="shot"><img src="screenshots/site-egitmen-detay.jpg" alt="Eğitmen profil sayfası: biyografi, sertifikalar ve haftalık müsaitlik takvimi"></div>
+	<figcaption><b>Şekil 5.</b> Eğitmen profil sayfası: fotoğraf, uzmanlık, biyografi, sertifikalar, haftalık müsaitlik tablosu ve “Randevu Al” bağlantısı.</figcaption>
+</figure>
+
+<h3>3.3 Programlar</h3>
+<p><b>Programlar → Yeni Ekle</b>. Program; bireysel veya grup antrenmanını, seviyesini, süresini, kontenjanını, fiyatını ve günlerini tanımlar.</p>
+<table>
+	<tr><th>Alan</th><th>Açıklama</th></tr>
+	<tr><td>Tür</td><td>Bireysel (PT) veya grup.</td></tr>
+	<tr><td>Seviye</td><td>Başlangıç, orta, ileri veya tüm seviyeler.</td></tr>
+	<tr><td>Süre</td><td>Örn. “60 dk”.</td></tr>
+	<tr><td>Kontenjan</td><td>Birebir için 1, grup için sınıf mevcudu.</td></tr>
+	<tr><td>Fiyat</td><td>Seans başı fiyat (₺). Ödeme tesiste yapılır.</td></tr>
+	<tr><td>Günler</td><td>Örn. “Pazartesi, Çarşamba, Cuma”.</td></tr>
+	<tr><td>Kazanımlar</td><td>Her satıra bir madde; program sayfasında işaretli liste olur.</td></tr>
+</table>
+<figure>
+	<div class="shot"><img src="screenshots/admin-program-duzenle.jpg" alt="Program düzenleme ekranı"></div>
+	<figcaption><b>Şekil 6.</b> Program düzenleme ekranı.</figcaption>
+</figure>
+<figure>
+	<div class="shot"><img src="screenshots/site-programlar.jpg" alt="Programlar arşiv sayfası"></div>
+	<figcaption><b>Şekil 7.</b> Programlar sayfası. Kartlarda tür, seviye, süre ve fiyat görünür.</figcaption>
+</figure>
+
+<h3>3.4 Paketler ve seans fiyatları</h3>
+<p><b>Paketler → Yeni Ekle</b>. Paket, bir programa bağlı çok seanslı satın alma seçeneğidir. Üyeye atandığında seans kredisi oluşur.</p>
+<table>
+	<tr><th>Alan</th><th>Açıklama</th></tr>
+	<tr><td>Program</td><td>Paketin bağlı olduğu program.</td></tr>
+	<tr><td>Seans sayısı</td><td>Paketteki toplam seans (kredi).</td></tr>
+	<tr><td>Fiyat</td><td>Paket toplam fiyatı.</td></tr>
+	<tr><td>Geçerlilik (gün)</td><td>Örn. 60 gün.</td></tr>
+	<tr><td>Öne çıkan</td><td>Ana sayfada vurgulanmasını sağlar.</td></tr>
+	<tr><td>Avantajlar</td><td>Her satıra bir avantaj.</td></tr>
+</table>
+<figure>
+	<div class="shot"><img src="screenshots/admin-paket-duzenle.jpg" alt="Paket düzenleme ekranı"></div>
+	<figcaption><b>Şekil 8.</b> Paket düzenleme: program, seans, fiyat, geçerlilik ve avantajlar.</figcaption>
+</figure>
+<figure>
+	<div class="shot"><img src="screenshots/site-uyelik.jpg" alt="Üyelik ve paketler sayfası"></div>
+	<figcaption><b>Şekil 9.</b> Üyelik sayfası: paketler, seans fiyatları ve kayıt çağrısı.</figcaption>
+</figure>
+
+<h3>3.5 Salonlar</h3>
+<p><b>Salonlar → Yeni Ekle</b>. Her salonun spor türü, kort numarası, kapasitesi, saatlik ücreti, ölçüsü, hakem durumu, olanakları ve galerisi tanımlanır.</p>
+<table>
+	<tr><th>Alan</th><th>Açıklama</th></tr>
+	<tr><td>Spor</td><td>Basketbol, voleybol, futsal, fonksiyonel vb.</td></tr>
+	<tr><td>Kort no</td><td>Örn. “Kort 1”, “Kort 2”, “Salon A”.</td></tr>
+	<tr><td>Kapasite / Ölçü</td><td>Kişi sayısı ve saha ölçüsü.</td></tr>
+	<tr><td>Saatlik ücret</td><td>Rezervasyon fiyatı.</td></tr>
+	<tr><td>Hakem</td><td>İşaretliyse rezervasyonda hakem hizmeti seçilebilir.</td></tr>
+	<tr><td>Olanaklar</td><td>Her satıra bir olanak (parke, skorboard, soyunma odası…).</td></tr>
+	<tr><td>Galeri</td><td>Salon fotoğrafları.</td></tr>
+</table>
+<div class="note"><b>Rubrik uyumu:</b> Sistemde <b>2 basketbol kortu</b> (Merkez ve Kuzey Basketbol Salonu) ve <b>1 voleybol/futsal salonu</b> (Çok Amaçlı Salon A) tanımlıdır. Ek olarak fonksiyonel antrenman stüdyosu bulunur.</div>
+<figure>
+	<div class="shot"><img src="screenshots/admin-salon-duzenle.jpg" alt="Salon düzenleme ekranı"></div>
+	<figcaption><b>Şekil 10.</b> Salon düzenleme: spor, kort, kapasite, ücret, hakem ve olanaklar.</figcaption>
+</figure>
+<div class="grid2">
+	<figure>
+		<div class="shot"><img src="screenshots/site-salonlar.jpg" alt="Salonlar listesi"></div>
+		<figcaption><b>Şekil 11.</b> Salonlar listesi.</figcaption>
+	</figure>
+	<figure>
+		<div class="shot"><img src="screenshots/site-salon-detay.jpg" alt="Salon detay sayfası"></div>
+		<figcaption><b>Şekil 12.</b> Salon detayı: galeri, olanaklar ve fiyat kartı.</figcaption>
+	</figure>
+</div>
+
+<h3>3.6 Ekipmanlar ve 3B modeller</h3>
+<p><b>Ekipmanlar → Yeni Ekle</b>. Her ekipman kaydı bir 3B modele bağlanır. Model listesi: Dambıl, Halter (Bar), Kettlebell, Koşu Bandı, Slam Topu ve Bench.</p>
+<table>
+	<tr><th>Alan</th><th>Açıklama</th></tr>
+	<tr><td>3B model</td><td>Vitrinde ve detay sayfasında yüklenecek düşük poligonlu model.</td></tr>
+	<tr><td>Marka</td><td>Örn. “SPOR NATION Pro”.</td></tr>
+	<tr><td>Teknik özellikler</td><td>Örn. “20 kg bar · 300 kg kapasite”.</td></tr>
+	<tr><td>İçerik</td><td>Kısa açıklama; kartlarda ve detayda gösterilir.</td></tr>
+	<tr><td>Öne çıkan görsel</td><td>3B desteklenmeyen cihazlarda yedek görsel.</td></tr>
+</table>
+<figure>
+	<div class="shot"><img src="screenshots/admin-ekipman-duzenle.jpg" alt="Ekipman düzenleme ekranı"></div>
+	<figcaption><b>Şekil 13.</b> Ekipman düzenleme ekranı.</figcaption>
+</figure>
+<div class="grid2">
+	<figure>
+		<div class="shot"><img src="screenshots/site-ekipmanlar.jpg" alt="Ekipmanlar sayfası"></div>
+		<figcaption><b>Şekil 14.</b> Ekipmanlar sayfası.</figcaption>
+	</figure>
+	<figure>
+		<div class="shot"><img src="screenshots/site-ekipman-detay.jpg" alt="Ekipman detayında 3B sahne"></div>
+		<figcaption><b>Şekil 15.</b> Ekipman detayında canlı 3B sahne.</figcaption>
+	</figure>
+</div>
+
+<h3>3.7 Olanaklar (tesis)</h3>
+<p><b>Olanaklar</b> bölümünde soyunma odası, duş, otopark, kafe gibi tesis hizmetleri ikon ve kısa açıklamayla tanımlanır. Ana sayfa ve Tesis sayfasında listelenir.</p>
+
+<!-- ============================ 4 ============================ -->
+<h2 class="sec" id="s4"><span class="num">04.</span> PT randevu ve salon rezervasyonu</h2>
+<div class="rule"></div>
+<p class="lead">Randevu sistemi yalnızca üyelere açıktır. Üye talep oluşturur, yönetim onaylar. Ödeme tesiste yapılır; sitede online ödeme yoktur.</p>
+
+<h3>4.1 PT randevu akışı</h3>
+<ol class="steps">
+	<li>Üye, <b>PT Randevusu</b> sayfasını açar.</li>
+	<li>Program veya paket seçer, eğitmeni belirler.</li>
+	<li>Tarih seçer; sistem eğitmenin haftalık müsaitliğine ve dolu saatlere göre uygun dilimleri getirir.</li>
+	<li>Saat seçip not ekleyerek talebi gönderir.</li>
+	<li>Talep <b>Bekliyor</b> durumunda yönetime düşer.</li>
+	<li>Yönetim onayladığında randevu kesinleşir ve üyenin paketinden <b>1 seans</b> düşülür.</li>
+</ol>
+<figure>
+	<div class="shot"><img src="screenshots/site-pt-randevu.jpg" alt="PT randevu formu"></div>
+	<figcaption><b>Şekil 16.</b> PT randevu formu: program/paket, eğitmen, tarih ve saat seçimi.</figcaption>
+</figure>
+
+<h3>4.2 Salon rezervasyonu akışı</h3>
+<ol class="steps">
+	<li>Üye, <b>Salon Rezervasyonu</b> sayfasını açar.</li>
+	<li>Salonu ve tarihi seçer; sistem 08:00–22:00 arası saatlik dilimleri getirir.</li>
+	<li>Dolu dilimler kapalıdır. İsteğe bağlı <b>hakem hizmeti</b> eklenebilir.</li>
+	<li>Talep gönderilir ve yönetim onayına düşer.</li>
+</ol>
+<figure>
+	<div class="shot"><img src="screenshots/site-salon-rezervasyon.jpg" alt="Salon rezervasyon formu"></div>
+	<figcaption><b>Şekil 17.</b> Salon rezervasyonu: salon, tarih, saat ve hakem seçimi.</figcaption>
+</figure>
+
+<h3>4.3 Yönetim onayı</h3>
+<p><b>SPOR NATION → Randevular</b> ekranında PT ve salon talepleri tek tabloda görünür. Her satırda üye, eğitmen/salon, tarih, saat, durum ve not bulunur. İşlem düğmeleri:</p>
+<table>
+	<tr><th>Düğme</th><th>Sonuç</th></tr>
+	<tr><td><b>Onayla</b></td><td>Randevu kesinleşir. PT ise paket kredisi düşülür.</td></tr>
+	<tr><td><b>Reddet</b></td><td>Talep reddedilir; kredi kullanılmaz.</td></tr>
+	<tr><td><b>Tamamla</b></td><td>Geçmiş randevu olarak işaretlenir.</td></tr>
+	<tr><td><b>İptal</b></td><td>Randevu iptal edilir; daha önce düşülen kredi iade edilir.</td></tr>
+</table>
+<figure>
+	<div class="shot"><img src="screenshots/admin-randevular.jpg" alt="Randevular yönetim ekranı"></div>
+	<figcaption><b>Şekil 18.</b> Randevular ekranı: tüm talepler ve durum işlemleri.</figcaption>
+</figure>
+
+<h3>4.4 Paket kredisi kuralları</h3>
+<ul>
+	<li>PT randevusu <b>onaylandığında</b> üyenin ilgili paketinden 1 seans düşülür.</li>
+	<li>Randevu <b>iptal edildiğinde</b> kullanılan kredi geri eklenir.</li>
+	<li>Paket kredisi bittiğinde yönetim yeni paket atamalıdır; onay ekranı bunu uyarır.</li>
+	<li>Salon rezervasyonları paket kredisi kullanmaz; saatlik ücret tesiste tahsil edilir.</li>
+</ul>
+
+<h3>4.5 Hakem hizmeti</h3>
+<p>Hakem hizmeti olan salonlarda rezervasyon sırasında “Hakem istiyorum” seçeneği çıkar. Ücret <b>Ayarlar</b> ekranındaki “Hakem ücreti” alanından değiştirilir (varsayılan 150 ₺).</p>
+
+<!-- ============================ 5 ============================ -->
+<h2 class="sec" id="s5"><span class="num">05.</span> Üye yönetimi</h2>
+<div class="rule"></div>
+
+<h3>5.1 Üye listesi</h3>
+<p><b>SPOR NATION → Üyeler</b> ekranı üyelerin ad, e-posta, telefon, üyelik tarihi, kalan paketleri ve randevu sayılarını gösterir.</p>
+<figure>
+	<div class="shot"><img src="screenshots/admin-uyeler.jpg" alt="Üyeler yönetim ekranı"></div>
+	<figcaption><b>Şekil 19.</b> Üyeler ekranı ve “Paket Ata” formu.</figcaption>
+</figure>
+
+<h3>5.2 Paket atama</h3>
+<ol class="steps">
+	<li><b>Üyeler</b> ekranındaki “Paket Ata” kutusunu bulun.</li>
+	<li>Üyeyi ve paketi seçin.</li>
+	<li><b>Paketi Ata</b> düğmesine basın.</li>
+	<li>Üyenin kalan seansları listede güncellenir. Aynı paket birden fazla kez atanabilir.</li>
+</ol>
+
+<h3>5.3 Üye hesabı ve randevu geçmişi</h3>
+<p>Üye, <code>/hesabim/</code> sayfasında profil bilgilerini günceller; aktif paketlerini, kalan seanslarını ve geçmiş randevularını görür. Yaklaşan randevuları iptal edebilir.</p>
+<figure>
+	<div class="shot"><img src="screenshots/site-hesabim.jpg" alt="Üye hesap sayfası"></div>
+	<figcaption><b>Şekil 20.</b> Üye hesabı: profil, paket kredileri ve randevu listesi.</figcaption>
+</figure>
+
+<h3>5.4 Kullanıcılar ve roller</h3>
+<p>Yeni üye site üzerinden <b>Üye Ol</b> sayfasından kayıt olur ve otomatik olarak <b>SPOR NATION Üyesi (sn_member)</b> rolünü alır. Yönetici, <b>Kullanıcılar</b> ekranından kullanıcı ekleyebilir, düzenleyebilir veya silebilir.</p>
+<figure>
+	<div class="shot"><img src="screenshots/admin-kullanici-listesi.jpg" alt="WordPress kullanıcı listesi"></div>
+	<figcaption><b>Şekil 21.</b> Kullanıcılar ekranı.</figcaption>
+</figure>
+
+<!-- ============================ 6 ============================ -->
+<h2 class="sec" id="s6"><span class="num">06.</span> Site ayarları</h2>
+<div class="rule"></div>
+<p><b>SPOR NATION → Ayarlar</b> ekranı, sitenin iletişim ve çalışma bilgilerini tek yerden yönetir.</p>
+<table>
+	<tr><th>Grup</th><th>Alanlar</th></tr>
+	<tr><td>İletişim</td><td>Telefon, e-posta, adres.</td></tr>
+	<tr><td>Çalışma saatleri</td><td>Hafta içi, hafta sonu metni; açılış ve kapanış saati.</td></tr>
+	<tr><td>Randevu kuralları</td><td>Seans süresi (dk), kaç gün sonrasına randevu alınabileceği.</td></tr>
+	<tr><td>Salon</td><td>Hakem ücreti.</td></tr>
+	<tr><td>Görünüm</td><td>Duyuru şeridi ve alt bilgi metni.</td></tr>
+	<tr><td>Sosyal medya</td><td>Instagram, YouTube, Facebook adresleri.</td></tr>
+</table>
+<figure>
+	<div class="shot"><img src="screenshots/admin-ayarlar.jpg" alt="SPOR NATION ayarlar ekranı"></div>
+	<figcaption><b>Şekil 22.</b> Ayarlar ekranı. Randevu motoru bu değerleri anında kullanır.</figcaption>
+</figure>
+<div class="tip"><b>İpucu:</b> Açılış/kapanış saatini değiştirdiğinizde salon rezervasyon dilimleri otomatik olarak yeni aralığa göre üretilir. Seans süresi PT ve salon dilimlerini etkiler.</div>
+
+<!-- ============================ 7 ============================ -->
+<h2 class="sec" id="s7"><span class="num">07.</span> Kurulum aracı ve örnek içerik</h2>
+<div class="rule"></div>
+<p><b>SPOR NATION → Kurulum</b> ekranı, sayfaları, menüleri ve örnek içerikleri oluşturur. İşlem <b>idempotenttir</b>: tekrar çalıştırıldığında mevcut içerikleri silmez, yalnızca eksik olanları ekler.</p>
+<ul>
+	<li>11 sayfa (Ana Sayfa, Üyelik, Tesis, Hakkımızda, İletişim, Giriş, Kayıt, Hesap, PT Randevu, Salon Rezervasyonu, Erişilebilirlik).</li>
+	<li>4 eğitmen, 6 program, 6 paket, 4 salon, 6 ekipman ve 6 olanak.</li>
+	<li>Ana menü ve alt bilgi menüsü.</li>
+	<li>Eğitmen–program ilişkileri ve haftalık müsaitlik satırları.</li>
+</ul>
+<figure>
+	<div class="shot"><img src="screenshots/admin-kurulum.jpg" alt="Kurulum ekranı"></div>
+	<figcaption><b>Şekil 23.</b> Kurulum ekranı. “Kurulumu Çalıştır” düğmesi güvenle tekrar kullanılabilir.</figcaption>
+</figure>
+<div class="warn"><b>Dikkat:</b> Kurulum aracı örnek içerik ekler. Gerçek işletme verilerinizi girdikten sonra tekrar çalıştırmanız gerekmez; çalıştırsanız bile mevcut kayıtlar korunur.</div>
+
+<!-- ============================ 8 ============================ -->
+<h2 class="sec" id="s8"><span class="num">08.</span> 3B ekipman deneyimi</h2>
+<div class="rule"></div>
+<p>Ekipmanlar, Three.js kütüphanesiyle tarayıcıda üretilen PBR malzemeli gerçekçi 3B modellerle sunulur. Harici bir 3B servisi veya dosya indirmesi yoktur; tüm modeller kodla oluşturulur ve site içinde yerel olarak çalışır. Ana sayfanın hero alanı bilinçli olarak tipografiktir; 3B yalnızca ekipman vitrininde kullanılır.</p>
+<h3>Kullanım</h3>
+<ul>
+	<li><b>Sürükle:</b> Modeli her yönde döndürür.</li>
+	<li><b>Tekerlek / pinch:</b> Yakınlaştırır.</li>
+	<li><b>Klavye:</b> Sahne odaklanınca ok tuşları döndürür, <kbd>+</kbd>/<kbd>−</kbd> yakınlaştırır.</li>
+	<li><b>Sekmeler:</b> Ana sayfadaki vitrinde altı model arasında geçiş yapılır.</li>
+</ul>
+<h3>Performans ve yedeklilik</h3>
+<ul>
+	<li>3B yalnızca sahne bulunan sayfalarda yüklenir (ana sayfa, ekipman arşivi/detayı, vitrin kısa kodu olan sayfalar).</li>
+	<li>Ekran 900 px’in altındaysa kart içi 3B sahneler başlatılmaz; yerine dekoratif ikon gösterilir. Boş tuval görünmez.</li>
+	<li>WebGL yoksa veya kullanıcı hareket azaltmayı seçtiyse statik yedek görünüm devreye girer.</li>
+	<li>Sahneler ekran dışına çıkınca durdurulur; sekme gizlenince animasyon duraklar.</li>
+</ul>
+<div class="tip"><b>Yeni model eklemek:</b> Ekipman kaydında “3B model” alanından mevcut altı modelden birini seçin. Tamamen yeni bir model için tema içindeki <code>three-scene.js</code> dosyasına model üreticisi eklenmesi gerekir; bu, kod düzeyinde bir geliştirmedir.</div>
+
+<!-- ============================ 9 ============================ -->
+<h2 class="sec" id="s9"><span class="num">09.</span> Erişilebilirlik</h2>
+<div class="rule"></div>
+<p>Site, WCAG 2.1 AA hedefleri doğrultusunda geliştirilmiştir. Kullanıcılar sağ altta bulunan erişilebilirlik araç çubuğuyla görünümü kişiselleştirebilir.</p>
+<table>
+	<tr><th>Özellik</th><th>Açıklama</th></tr>
+	<tr><td>İçeriğe geç</td><td>Klavyeyle ilk <kbd>Tab</kbd> basışında görünen bağlantı, menüyü atlayıp içeriğe gider.</td></tr>
+	<tr><td>Metin boyutu</td><td>Normal, Büyük ve Çok Büyük seçenekleri. Tercih tarayıcıda saklanır.</td></tr>
+	<tr><td>Kontrast modu</td><td>Yüksek kontrastlı renk paletine geçer.</td></tr>
+	<tr><td>Klavye gezinmesi</td><td>Tüm bağlantı, düğme ve form alanları klavyeyle kullanılabilir; odak halkaları görünür.</td></tr>
+	<tr><td>ARIA ve etiketler</td><td>Form alanları etiketlidir; 3B tuval rol ve açıklama taşır; sekmeler <code>aria-selected</code> kullanır.</td></tr>
+	<tr><td>Hareket azaltma</td><td><code>prefers-reduced-motion</code> açıksa animasyonlar sadeleşir.</td></tr>
+	<tr><td>Alt metin</td><td>Tüm anlamlı görsellerde alternatif metin bulunur.</td></tr>
+</table>
+<figure>
+	<div class="shot"><img src="screenshots/site-erisilebilirlik.jpg" alt="Erişilebilirlik sayfası"></div>
+	<figcaption><b>Şekil 24.</b> Erişilebilirlik sayfası ve araç çubuğu.</figcaption>
+</figure>
+
+<!-- ============================ 10 ============================ -->
+<h2 class="sec" id="s10"><span class="num">10.</span> Sayfa kısa kodları</h2>
+<div class="rule"></div>
+<p>Sayfa veya yazı içeriğine aşağıdaki kısa kodları ekleyerek ilgili listeyi istediğiniz yerde gösterebilirsiniz. Gutenberg’de <b>Kısa Kod</b> bloğu kullanılabilir.</p>
+<table>
+	<tr><th>Kısa kod</th><th>Gösterdiği</th><th>Parametreler</th></tr>
+	<tr><td><code>[sn_trainers]</code></td><td>Eğitmen kartları</td><td><code>limit</code></td></tr>
+	<tr><td><code>[sn_programs]</code></td><td>Program kartları</td><td><code>limit</code>, <code>type</code> (individual/group)</td></tr>
+	<tr><td><code>[sn_packages]</code></td><td>Paket kartları</td><td><code>limit</code></td></tr>
+	<tr><td><code>[sn_halls]</code></td><td>Salon kartları</td><td><code>limit</code></td></tr>
+	<tr><td><code>[sn_amenities]</code></td><td>Tesis olanakları</td><td><code>limit</code></td></tr>
+	<tr><td><code>[sn_equipment_grid]</code></td><td>3B ekipman ızgarası</td><td><code>limit</code></td></tr>
+	<tr><td><code>[sn_equipment_showcase]</code></td><td>Sekmeli 3B vitrin</td><td>—</td></tr>
+	<tr><td><code>[sn_stats]</code></td><td>Sayaçlar</td><td>—</td></tr>
+	<tr><td><code>[sn_cta]</code></td><td>Çağrı bloğu</td><td><code>title</code>, <code>text</code>, <code>button</code>, <code>url</code></td></tr>
+	<tr><td><code>[sn_contact]</code></td><td>İletişim bilgileri</td><td><code>show_map</code></td></tr>
+	<tr><td><code>[sn_availability]</code></td><td>Eğitmen müsaitliği</td><td><code>trainer</code> (ID)</td></tr>
+</table>
+<p class="small">Örnek: <code>[sn_programs limit="3" type="group"]</code> yalnızca ilk üç grup programını listeler.</p>
+
+<!-- ============================ 11 ============================ -->
+<h2 class="sec" id="s11"><span class="num">11.</span> Teknik bilgiler ve veritabanı</h2>
+<div class="rule"></div>
+<table>
+	<tr><th>Bileşen</th><th>Değer</th></tr>
+	<tr><td>WordPress</td><td>7.1.3</td></tr>
+	<tr><td>PHP</td><td>8.3.36</td></tr>
+	<tr><td>Veritabanı</td><td>MariaDB 10.4 · <code>spor_nationdb</code></td></tr>
+	<tr><td>Tablo öneki</td><td><code>wp_</code></td></tr>
+	<tr><td>Tema</td><td><code>spor-nation</code></td></tr>
+	<tr><td>Eklenti</td><td><code>spor-nation-core</code></td></tr>
+	<tr><td>Dil / saat dilimi</td><td>Türkçe · Istanbul</td></tr>
+</table>
+
+<h3>Özel tablolar</h3>
+<table>
+	<tr><th>Tablo</th><th>İçerik</th></tr>
+	<tr><td><code>wp_sn_availability</code></td><td>Eğitmenlerin haftalık müsaitlik pencereleri (gün, başlangıç, bitiş).</td></tr>
+	<tr><td><code>wp_sn_pt_bookings</code></td><td>PT randevu talepleri, durum, paket ve kredi bilgisi.</td></tr>
+	<tr><td><code>wp_sn_hall_bookings</code></td><td>Salon rezervasyonları ve hakem seçimi.</td></tr>
+	<tr><td><code>wp_sn_member_packages</code></td><td>Üyelere atanmış paketler, toplam/kullanılan seans.</td></tr>
+</table>
+
+<h3>İçerik türleri</h3>
+<table>
+	<tr><th>Tür</th><th>Panel adı</th><th>Slug</th></tr>
+	<tr><td><code>sn_trainer</code></td><td>Eğitmenler</td><td><code>egitmenler</code></td></tr>
+	<tr><td><code>sn_program</code></td><td>Programlar</td><td><code>programlar</code></td></tr>
+	<tr><td><code>sn_package</code></td><td>Paketler</td><td><code>paketler</code></td></tr>
+	<tr><td><code>sn_hall</code></td><td>Salonlar</td><td><code>salonlar</code></td></tr>
+	<tr><td><code>sn_equipment</code></td><td>Ekipmanlar</td><td><code>ekipmanlar</code></td></tr>
+	<tr><td><code>sn_amenity</code></td><td>Olanaklar</td><td><code>olanaklar</code></td></tr>
+</table>
+
+<div class="note"><b>Yedekleme:</b> Veritabanı yedeği <code>spor-nation-database.sql</code>, içerik dışa aktarımı <code>spor-nation-export-000.xml</code>, tüm site dosyaları <code>spor-nation-wordpress.zip</code> içindedir. Yedekleri düzenli olarak yenileyin.</div>
+
+<!-- ============================ 12 ============================ -->
+<h2 class="sec" id="s12"><span class="num">12.</span> Teslim dosyaları ve yedekleme</h2>
+<div class="rule"></div>
+<table>
+	<tr><th>Dosya</th><th>İçerik</th></tr>
+	<tr><td><code>spor-nation-wordpress.zip</code></td><td>Tam WordPress klasörü (tema, eklenti, medya, yapılandırma).</td></tr>
+	<tr><td><code>spor-nation-database.sql</code></td><td>Veritabanı dökümü; tüm içerik ve randevu kayıtları.</td></tr>
+	<tr><td><code>spor-nation-export-000.xml</code></td><td>WordPress WXR içerik dışa aktarımı (Araçlar → Dışa Aktar eşdeğeri).</td></tr>
+	<tr><td><code>SPOR-NATION-Kullanici-Kilavuzu.html</code></td><td>Bu kılavuz (ekran görüntüleriyle).</td></tr>
+	<tr><td><code>SPOR-NATION-Kullanici-Kilavuzu.pdf</code></td><td>Yazdırmaya hazır PDF sürümü.</td></tr>
+	<tr><td><code>screenshots/</code></td><td>Kılavuzda kullanılan güncel ekran görüntüleri (site, yönetim paneli, bildirim ve iletişim akışları).</td></tr>
+	<tr><td><code>README.md</code></td><td>Teslim dosyalarının listesi, üretim tarihleri ve yenileme adımları.</td></tr>
+</table>
+<h3>Yedekten geri yükleme</h3>
+<ol class="steps">
+	<li>WordPress dosyalarını zip’ten çıkarın.</li>
+	<li>Veritabanını <code>spor-nation-database.sql</code> ile geri yükleyin.</li>
+	<li><code>wp-config.php</code> veritabanı bilgilerini kontrol edin.</li>
+	<li>Panelde <b>Ayarlar → Kalıcı Bağlantılar</b> ekranını bir kez kaydedin.</li>
+	<li>Gerekirse <b>SPOR NATION → Kurulum</b> ile eksik sayfaları tamamlayın.</li>
+</ol>
+
+<!-- ============================ 13 ============================ -->
+<h2 class="sec" id="s13"><span class="num">13.</span> Sorun giderme</h2>
+<div class="rule"></div>
+<table>
+	<tr><th>Belirti</th><th>Çözüm</th></tr>
+	<tr><td>Sayfalar 404 veriyor</td><td><b>Ayarlar → Kalıcı Bağlantılar</b> ekranında “Kaydet”e basın. Apache’de <code>mod_rewrite</code> açık olmalı.</td></tr>
+	<tr><td>Randevu saatleri gelmiyor</td><td>Eğitmenin haftalık müsaitliğini ve <b>Ayarlar</b>’daki açılış/kapanış saatlerini kontrol edin.</td></tr>
+	<tr><td>Paket kredisi düşmüyor</td><td>Randevunun <b>Onayla</b> ile onaylandığından ve üyeye paket atandığından emin olun.</td></tr>
+	<tr><td>3B sahne görünmüyor</td><td>Tarayıcıda WebGL’in açık olduğunu kontrol edin. Mobilde kart içi 3B yerine ikon gösterilmesi normaldir.</td></tr>
+	<tr><td>Bildirim e-postası gelmiyor</td><td><b>Fluent SMTP → Connections</b> ekranında varsayılan bağlantıyı ve SMTP bilgilerini kontrol edin. Yerel ortamda Mailpit (<code>http://localhost:8025</code>) tüm postaları yakalar; canlı ortamda gönderen adresin (<code>info@spornation.com</code>) sağlayıcıca doğrulanmış olması gerekir.</td></tr>
+	<tr><td>Görsel yüklenmiyor</td><td><code>wp-content/uploads</code> klasörünün yazma iznini kontrol edin.</td></tr>
+</table>
+
+<!-- ============================ 14 ============================ -->
+<h2 class="sec" id="s14"><span class="num">14.</span> Rubrik eşleştirmesi</h2>
+<div class="rule"></div>
+<p class="lead">Aşağıdaki tablo, proje gereksinimlerinin hangi ekran ve dosyalarda karşılandığını gösterir.</p>
+<table>
+	<tr><th>Rubrik maddesi</th><th>Puan</th><th>Karşılandığı yer</th></tr>
+	<tr><td>WordPress klasörü</td><td>2,5</td><td><code>spor-nation-wordpress.zip</code></td></tr>
+	<tr><td>Veritabanı dosyası</td><td>2,5</td><td><code>spor-nation-database.sql</code></td></tr>
+	<tr><td>WordPress dışa aktarım (XML)</td><td>5</td><td><code>spor-nation-export-000.xml</code></td></tr>
+	<tr><td>Sistem Kullanım Kılavuzu</td><td>15</td><td>Bu belge + <code>screenshots/</code></td></tr>
+	<tr><td>Birebir antrenman</td><td>5</td><td>Programlar → “Bireysel” tür; PT Randevusu</td></tr>
+	<tr><td>Grup antrenmanı</td><td>5</td><td>Programlar → “Grup” türü (HIIT, Pilates, Kadınlara Özel Kuvvet)</td></tr>
+	<tr><td>PT paketleri ve seans fiyatları</td><td>5</td><td>Paketler + Üyelik sayfası</td></tr>
+	<tr><td>Antrenman detayları (kapsam, içerik, günler)</td><td>5</td><td>Program düzenleme: süre, günler, kazanımlar</td></tr>
+	<tr><td>Eğitmen seçimi</td><td>5</td><td>PT Randevu formu + eğitmen profilleri</td></tr>
+	<tr><td>Online randevu ve rezervasyon</td><td>5</td><td>PT Randevusu + Salon Rezervasyonu + yönetim onayı</td></tr>
+	<tr><td>Eğitmen profilleri (foto, uzmanlık, özgeçmiş, sertifika, takvim)</td><td>5</td><td>Eğitmen detay şablonu + haftalık müsaitlik tablosu</td></tr>
+	<tr><td>Salonlar ve kiralama (2 basketbol, 1 voleybol, hakem, foto, rezervasyon)</td><td>5</td><td>4 salon kaydı + Salon Rezervasyonu + hakem ücreti</td></tr>
+	<tr><td>Tesis olanakları (soyunma, duş, otopark, kafe)</td><td>5</td><td>Olanaklar + Tesis sayfası</td></tr>
+	<tr><td>Üyelik (kayıt, giriş, profil, randevu listesi)</td><td>10</td><td>Üye Ol / Giriş / Hesabım + Üyeler ekranı</td></tr>
+	<tr><td>Erişilebilirlik</td><td>10</td><td>Erişilebilirlik araç çubuğu, klavye, kontrast, alt metin, skip link</td></tr>
+	<tr><td>Envato / Git bağlantısı</td><td>10</td><td>Kaynak kod tamamen özel üretimdir; teslim öncesi kendi GitHub/Envato hesabınızda depo açıp bağlantıyı ödev formuna ekleyin</td></tr>
+</table>
+<div class="warn"><b>Teslim notu:</b> “Envato / Git bağlantısı” (10 puan) sizin kendi hesabınızda yayınlanmalıdır. Proje klasörünü veya yalnızca <code>wp-content/themes/spor-nation</code> ile <code>wp-content/plugins/spor-nation-core</code> klasörlerini GitHub’da yeni bir depoya yükleyip depo adresini ödev teslim formuna ekleyin. Tema ve eklenti tamamen bu proje için yazıldığından telif açısından engel yoktur.</div>
+
+<h3>Demo hesaplar</h3>
+<table>
+	<tr><th>Rol</th><th>E-posta / kullanıcı</th><th>Şifre</th></tr>
+	<tr><td>Yönetici</td><td><code>admin</code> · <code>admin@spornation.local</code></td><td><code>SporNation!2026</code></td></tr>
+	<tr><td>Üye</td><td><code>uye@spornation.local</code></td><td><code>Uye!2026</code></td></tr>
+</table>
+
+<!-- ============================ 15 ============================ -->
+<h2 class="sec" id="s15"><span class="num">15.</span> Bildirimler, e-posta ve iletişim formu</h2>
+<div class="rule"></div>
+<p class="lead">Bu bölüm, üyelik yaşam döngüsü bildirimlerini, e-posta teslim altyapısını ve iletişim formunu açıklar. Tüm akışlar kod gerektirmeden yönetim panelinden izlenebilir.</p>
+
+<h3>15.1 Üyelik bildirimleri</h3>
+<p>Bir paket atandığında, üyelik durumu değiştiğinde veya süre bitişi yaklaştığında üye hem uygulama içinde hem e-posta ile bilgilendirilir. Bildirim türleri:</p>
+<table>
+	<tr><th>Olay</th><th>Başlık</th><th>Ne zaman</th></tr>
+	<tr><td>Başlatma</td><td>Üyelik Başlatıldı</td><td>Paket atandığı anda (üye tarafından veya yönetici tarafından).</td></tr>
+	<tr><td>Güncelleme</td><td>Üyelik Güncellendi</td><td>Plan, tarih, kredi veya durum yönetici tarafından değiştirildiğinde.</td></tr>
+	<tr><td>Bitiş hatırlatması</td><td>Üyelik Bitiş Hatırlatması</td><td>Günlük cron ile bitişten 7, 3 ve 0 gün önce.</td></tr>
+</table>
+<p>Giriş yapan üyenin üst menüsünde zil simgesi ve okunmamış bildirim sayacı bulunur. Zile tıklayarak bildirimler görüntülenir; tek tek veya “Tümünü okundu işaretle” ile okunabilir.</p>
+<figure>
+	<div class="shot"><img src="screenshots/site-bildirimler.jpg" alt="Üye hesabında bildirim zili ve okunmamış bildirimler"></div>
+	<figcaption><b>Şekil 25.</b> Üye hesabı: bildirim zili, okunmamış rozeti ve bildirim akışı.</figcaption>
+</figure>
+<div class="note"><b>REST uçları:</b> <code>GET /wp-json/spor-nation/v1/notifications</code>, <code>POST …/notifications/read</code>, <code>POST …/notifications/read-all</code>. Tümü giriş gerektirir ve yalnızca oturum açan üyenin kayıtlarını döndürür. Yönetici için <code>GET …/members/&lt;id&gt;/notifications</code> ayrıca <code>manage_options</code> yetkisi ister.</div>
+
+<h3>15.2 E-posta teslimi ve hatırlatma zamanlayıcısı</h3>
+<p>Tema ve eklenti e-postaları WordPress <code>wp_mail()</code> fonksiyonuyla gönderilir. Teslim, <b>Fluent SMTP</b> eklentisi üzerinden yapılır:</p>
+<ul>
+	<li><b>Yerel ortam:</b> Mailpit konteyneri SMTP <code>mailpit:1025</code> üzerinden tüm postaları yakalar; kutu <code>http://localhost:8025</code> adresindedir.</li>
+	<li><b>Canlı ortam:</b> <b>Fluent SMTP → Connections</b> ekranında gerçek SMTP bilgileri (sunucu, port, şifreleme, kullanıcı, şifre) girilir. Gönderen adresi (<code>info@spornation.com</code>) sağlayıcı tarafından doğrulanmalıdır.</li>
+	<li><b>Görünüm:</b> HTML şablon, marka rengi ve üyelik paneli bağlantısı otomatik eklenir; içerik tamamen Türkçedir.</li>
+</ul>
+<p><code>sn_membership_reminders</code> adlı günlük cron olayı aktif üyelikleri kontrol eder, süresi dolanları işaretler ve 7/3/0 gün eşiklerinde hatırlatma gönderir. Her üye ve paket kaydı için gönderim bayrağı user meta’da tutulur; aynı hatırlatma tekrar gönderilmez.</p>
+<figure>
+	<div class="shot"><img src="screenshots/admin-bildirimler.jpg" alt="Yönetici bildirim ayarları ve gönderilen bildirimler"></div>
+	<figcaption><b>Şekil 26.</b> SPOR NATION → Bildirimler: hatırlatma günleri, konu şablonları, manuel gönderim ve gönderim günlüğü.</figcaption>
+</figure>
+<figure>
+	<div class="shot"><img src="screenshots/mailpit-inbox.jpg" alt="Mailpit'te yakalanan üyelik e-postaları"></div>
+	<figcaption><b>Şekil 27.</b> Mailpit kutusu: üyelik bildirimleri gerçek dışarı gönderim olmadan doğrulanabilir.</figcaption>
+</figure>
+<div class="warn"><b>Dikkat:</b> Yerel Docker ortamında harici MTA bulunmadığından SMTP eklentisi olmadan e-posta gönderimi başarısız olur. Fluent SMTP etkin ve Mailpit’e yönlendirilmiş olarak teslim edilir.</div>
+
+<h3>15.3 İletişim formu</h3>
+<p>İletişim sayfasındaki form ad soyad, e-posta, telefon, konu ve mesaj alanlarını içerir. Gönderimde doğrulama ve nonce kontrolü yapılır; mesaj <code>wp_sn_contact_messages</code> tablosuna kaydedilir ve site e-posta adresine iletilir. Yönetici <b>SPOR NATION → Mesajlar</b> ekranından tüm mesajları görüp okundu olarak işaretleyebilir.</p>
+<figure>
+	<div class="shot"><img src="screenshots/site-iletisim-formu.jpg" alt="İletişim sayfasındaki iletişim formu"></div>
+	<figcaption><b>Şekil 28.</b> İletişim formu ve gönderim geri bildirimi.</figcaption>
+</figure>
+<figure>
+	<div class="shot"><img src="screenshots/admin-mesajlar.jpg" alt="Yönetici iletişim mesajları listesi"></div>
+	<figcaption><b>Şekil 29.</b> Yönetici → Mesajlar: gelen iletiler ve okundu durumu.</figcaption>
+</figure>
+
+<h3>15.4 Kendinden hizmet üyelik başlatma</h3>
+<p>Üyelik sayfasındaki her paket kartında “Üyeliği Başlat” düğmesi bulunur. Giriş yapmamış ziyaretçi seçtiği paketle birlikte giriş sayfasına yönlendirilir; giriş veya kayıt sonrası paket seçimi korunur. Giriş yapmış üye düğmeye bastığında üyelik kaydı oluşturulur, başlatma bildirimi ve e-postası gönderilir. Yönetici <b>Üyeler</b> ekranından durum, bitiş tarihi ve seans kredilerini düzenleyebilir; değişiklik üyeye anında yansır.</p>
+<figure>
+	<div class="shot"><img src="screenshots/site-uyelik-kosullari.jpg" alt="Üyelik Koşulları sayfası"></div>
+	<figcaption><b>Şekil 30.</b> Üyelik Koşulları ve KVKK metinleri kayıt formunda ve alt menüde bağlantılıdır.</figcaption>
+</figure>
+
+<h3>15.5 Yetki ve API özeti</h3>
+<table>
+	<tr><th>Alan</th><th>Açıklama</th></tr>
+	<tr><td>Yönetici yetkileri</td><td><code>administrator</code> rolüne tüm içerik ve kullanıcı yetkileri açıkça atanır; altı özel içerik türü <code>show_ui</code>, <code>show_in_menu</code>, <code>show_in_rest</code> ve <code>map_meta_cap</code> ile kayıtlıdır.</td></tr>
+	<tr><td>Alanlar</td><td>Fiyat, süre, kapasite, program/eğitmen atamaları meta kutularda düzenlenir; güvenli alanlar REST’te de görünür. Özel veriler (telefon, e-posta, sertifika) REST’te yer almaz.</td></tr>
+	<tr><td>Genel uçlar</td><td>Programlar, eğitmenler, salonlar ve paketler giriş yapmadan okunabilir.</td></tr>
+	<tr><td>Üye uçları</td><td>Rezervasyon oluşturma/iptal, profil, bildirim okuma işlemleri giriş ve sahiplik kontrolü gerektirir.</td></tr>
+</table>
+
+<p class="footer-guide">SPOR NATION Spor Kompleksi · Sistem Kullanım Kılavuzu · Sürüm 1.1 · Kasım 2026<br>
+Bu belge, WordPress yönetim paneli üzerinden tüm içerik ve randevu süreçlerinin kod yazmadan yönetilebildiğini gösterir.</p>
+
+</main>
+</div>
+</body>
+</html>

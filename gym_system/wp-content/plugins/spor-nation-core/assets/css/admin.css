@@ -1,0 +1,120 @@
+/* SPOR NATION admin styles */
+.sn-admin .sn-admin__lead {
+	max-width: 760px;
+	color: #50575e;
+	font-size: 14px;
+	line-height: 1.6;
+}
+.sn-admin-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 16px;
+	margin: 24px 0 32px;
+	max-width: 1100px;
+}
+.sn-admin-card {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	text-decoration: none;
+	color: inherit;
+	transition: border-color .15s cubic-bezier(0.2, 0.7, 0.2, 1), transform .15s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.sn-admin-card:hover { border-color: #c6ff3d; transform: translateY(-1px); }
+.sn-admin-card__value { font-size: 34px; font-weight: 700; line-height: 1; color: #101114; }
+.sn-admin-card__label { font-size: 13px; color: #646970; }
+.sn-admin-quick { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+.sn-admin-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin: 0 0 24px;
+	max-width: 1100px;
+}
+.sn-admin-filter { display: flex; align-items: center; gap: 8px; margin: 12px 0 16px; }
+.sn-admin-inline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.sn-admin-inline select { min-width: 240px; }
+.sn-admin-table { margin-top: 8px; }
+.sn-admin-table td { vertical-align: top; }
+.sn-admin-table__actions { white-space: nowrap; }
+.sn-admin-table__actions .button { margin: 0 4px 4px 0; }
+.sn-status {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.5;
+	background: #f0f0f1;
+	color: #3c434a;
+}
+.sn-status--pending { background: #fcf3d8; color: #8a6100; }
+.sn-status--approved { background: #ddf7d4; color: #1c6b21; }
+.sn-status--rejected { background: #fbdcdc; color: #9c1c1c; }
+.sn-status--cancelled { background: #ececec; color: #50575e; }
+.sn-status--completed { background: #dceaf7; color: #135e8a; }
+
+/* Meta boxes */
+.sn-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; }
+.sn-field { margin: 0 0 14px; }
+.sn-field > label { display: block; margin-bottom: 5px; font-weight: 600; }
+.sn-field .widefat { max-width: 100%; }
+.sn-field__hint { display: block; margin-top: 4px; color: #646970; font-size: 12px; }
+.sn-field--check label { font-weight: 400; }
+.sn-checks { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.sn-checks label { font-weight: 400; }
+.sn-repeater { margin-bottom: 10px; }
+.sn-repeater__row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 10px;
+	margin-bottom: 8px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+}
+.sn-repeater__row input[type="text"],
+.sn-repeater__row input[type="url"] { flex: 1; }
+.sn-repeater__row--availability select { max-width: 180px; }
+.sn-repeater .sn-repeat-remove {
+	color: #b32d2e;
+	font-size: 18px;
+	line-height: 1;
+	min-height: 30px;
+}
+.sn-gallery__list { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.sn-gallery__item {
+	position: relative;
+	display: block;
+	width: 84px;
+	height: 84px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	overflow: hidden;
+	background: #f0f0f1;
+}
+.sn-gallery__item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sn-gallery__remove {
+	position: absolute;
+	top: 2px;
+	right: 2px;
+	width: 22px;
+	height: 22px;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(0,0,0,.75);
+	color: #fff;
+	cursor: pointer;
+	line-height: 1;
+}
+@media (max-width: 782px) {
+	.sn-grid-2 { grid-template-columns: 1fr; }
+	.sn-repeater__row { flex-wrap: wrap; }
+}
+

@@ -1,0 +1,1649 @@
+# Translation of Themes - NewsMash in Turkish
+# This file is distributed under the same license as the Themes - NewsMash package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-28 17:08:05+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: tr\n"
+"Project-Id-Version: Themes - NewsMash\n"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "NewsMash"
+msgstr "NewsMash"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "NewsMash is a fast, clean, Best Responsive News Magazine WordPress theme. NewsMash is suitable for dynamic news, newspapers, magazine, publishers, blogs, editors, online and gaming magazines, newsportals,personal blogs, newspaper, publishing or review siteand any creative website. With its modern and clean design, NewsMash offers a visually appealing layout that is easy to navigate, making it ideal for delivering content to your readers. This theme comes equipped with a range of customizable options, custom widgets, and color schemes, allowing you to tailor your website to your specific needs and branding. It also supports various post formats, making it easy to present a variety of content types, from articles and videos to images and galleries. NewsMash is optimized for speed and SEO, ensuring that your website loads quickly and ranks well in search engine results. Its responsive design ensures that your content looks great on all devices, whether it's a desktop computer, tablet, or smartphone. NewsMash demos https://preview.desertthemes.com/newsmash/"
+msgstr "NewsMash dinamik haberler, gazeteler, dergiler, yayıncılar, bloglar, editörler, çevrim içi ve oyun dergileri, haber portalları, kişisel bloglar, gazete, yayın veya inceleme siteleri ve her türlü yaratıcı web sitesi için uygun; hızlı, temiz, en iyi uyumlu haber dergisi WordPress temasıdır. Modern ve temiz tasarımıyla NewsMash, gezinmesi kolay, görsel olarak çekici bir yerleşim sunarak okuyucularınıza içerik sunmak için idealdir. Bu tema, web sitenizi özel ihtiyaçlarınıza ve markanıza göre uyarlamanıza olanak tanıyan bir dizi özelleştirilebilir seçenek, özel bileşen ve renk şemasıyla donatılmıştır. Ayrıca makalelerden videolara, görsellerden galerilere kadar çeşitli içerik türlerinin sunulmasını kolaylaştıran çeşitli yazı biçimlerini destekler. NewsMash, web sitenizin hızlı yüklenmesini ve arama motoru sonuçlarında iyi sıralanmasını sağlayacak şekilde hız ve SEO için optimize edilmiştir. Uyumlu tasarımı, içeriğinizin masaüstü bilgisayar, tablet veya akıllı telefon fark etmeksizin tüm cihazlarda harika görünmesini sağlar. NewsMash örnek siteleri https://preview.desertthemes.com/newsmash/"
+
+#: inc/extras.php:80
+msgid "No posts found in this category."
+msgstr "Bu kategoride yazı bulunamadı."
+
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:119
+msgid "Top Tags Styles"
+msgstr "En Popüler Etiketler Stilleri"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1361
+msgid "Background Styles"
+msgstr "Arka Plan Stilleri"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1328
+msgid "Color Styles"
+msgstr "Renk Stilleri"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1294
+msgid "Pagination Styles"
+msgstr "Sayfalama Stilleri"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:102
+msgid "Load More"
+msgstr "Daha Fazla Yükle"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:112
+msgid "Load More Button Label"
+msgstr "Daha fazla yükle düğmesi etiketi"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:203
+msgid "Blog Styles"
+msgstr "Blog Stilleri"
+
+#. translators: 1: welcome page link starting html tag, 2: welcome page link
+#. ending html tag.
+#: inc/admin/getting-started.php:50
+msgid "Import Demo"
+msgstr "Demoyu İçe Aktar"
+
+#: inc/admin/getting-started.php:33
+msgid "Theme Screenshot"
+msgstr "Tema Ekran Görüntüsü"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:293
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:598
+msgid "Typography Features"
+msgstr "Yazı görünümü özellikleri"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:577
+msgid "Slider Styles"
+msgstr "Slayt gösterisi aracı stilleri"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:594
+msgid "Icons"
+msgstr "Simgeler"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:118
+msgid "Featured Types"
+msgstr "Öne çıkarılmış türler"
+
+#. translators: %s: plugin name
+#: inc/customizer/customizer-plugin-notice/newsmash-notify-plugin.php:12
+msgid "To take full advantage of all the features of this theme. please install and activate %s plugin then use the demo importer and install the Demo according to your need."
+msgstr "Bu temanın tüm özelliklerinden tam anlamıyla yararlanmak için, lütfen %s eklentisini kurup etkinleştirin, ardından demo içe aktarıcısını kullanarak ihtiyacınıza göre demoyu kurun."
+
+#: inc/customizer/controls/code/upgrade/class-customize.php:73
+msgid "Upgrade to Newsmash Pro"
+msgstr "Newsmash Pro'ya yükselt"
+
+#: inc/admin/getting-started.php:44
+msgid "To take full advantage of all the features of this theme, Please click the <strong>Import Demo</strong> and Install and Activate the plugin then use the demo importer and <strong>install the Demo</strong> according to your need."
+msgstr "Bu temanın tüm özelliklerinden tam anlamıyla yararlanmak için, lütfen <strong>Demoyu İçe Aktar</strong>'a tıklayın ve eklentiyi kurup etkinleştirin, ardından demo içe aktarıcısını kullanarak ihtiyacınıza göre demoyu <strong>kurun</strong>."
+
+#. translators: 1: welcome page link starting html tag, 2: welcome page link
+#. ending html tag.
+#: inc/admin/getting-started.php:40
+msgid "Welcome! Thank you for choosing %1$s!"
+msgstr "Hoş geldiniz! %1$s'ı seçtiğiniz için teşekkür ederiz!"
+
+#: woocommerce/content-product.php:32
+msgid "Sale"
+msgstr "Satış"
+
+#: woocommerce/cart/mini-cart.php:119
+msgid "Remove this item"
+msgstr "Bu öğeyi kaldır"
+
+#: woocommerce/cart/mini-cart.php:74 woocommerce/cart/mini-cart.php:159
+msgid "No products in the cart."
+msgstr "Sepette ürün yok."
+
+#: woocommerce/cart/mini-cart.php:68 woocommerce/cart/mini-cart.php:154
+msgid "Checkout"
+msgstr "Ödeme"
+
+#: woocommerce/cart/mini-cart.php:66 woocommerce/cart/mini-cart.php:152
+msgid "Subtotal:"
+msgstr "Ara Toplam:"
+
+#: template-parts/section-slider.php:43
+msgid "By"
+msgstr "Tarafından"
+
+#: template-parts/section-slider.php:22
+msgid "12"
+msgstr "12"
+
+#: template-parts/section-slider.php:22
+msgid "8"
+msgstr "8"
+
+#: template-parts/content.php:29
+msgid "Pages:"
+msgstr "Sayfalar:"
+
+#. translators: %s: Name of current post.
+#: template-parts/content.php:24
+msgid "Continue reading %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "%s okumaya devam et <span class=\"meta-nav\">&rarr;</span>"
+
+#: template-parts/content-none.php:39
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Aradığınız şeyi bulamıyoruz gibi görünüyor. Belki arama yapmak yardımcı olabilir."
+
+#: template-parts/content-none.php:32
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Üzgünüz, ancak arama terimlerinizle eşleşen bir şey bulunamadı. Lütfen farklı anahtar kelimelerle tekrar deneyin."
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:19
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "İlk yazınızı yayınlamaya hazır mısınız? <a href=\"%1$s\">Buradan başlayın</a>."
+
+#: single.php:52 template-parts/content-page-classic.php:45
+#: template-parts/content-page-list.php:60
+#: template-parts/content-page-minimal.php:31
+#: template-parts/content-page.php:45 template-parts/section-slider.php:51
+msgid "Comments"
+msgstr "Yorumlar"
+
+#. Template Name of the theme
+msgid "Builder Page"
+msgstr "Yapıcı Sayfa"
+
+#. Template Name of the theme
+msgid "Fullwidth Page"
+msgstr "Tam Genişlikte Sayfa"
+
+#. Template Name of the theme
+msgid "Frontpage"
+msgstr "Ana Sayfa"
+
+#: inc/widgets/widgets-init.php:208
+msgctxt "Remove"
+msgid "X"
+msgstr "X"
+
+#: inc/widgets/widgets-init.php:195
+msgid "Upload"
+msgstr "Yükle"
+
+#: inc/widgets/posts-slider.php:121
+msgid "Select category"
+msgstr "Kategori seç"
+
+#: inc/widgets/popular-post.php:121 inc/widgets/posts-slider.php:123
+msgid "Number of Post to Show"
+msgstr "Gösterilecek Yazı Sayısı"
+
+#: inc/widgets/popular-post.php:20
+msgid "Displays posts from selected category."
+msgstr "Seçilen kategoriden yazıları görüntüler."
+
+#: inc/template-tags.php:760
+msgid "Recent"
+msgstr "Son"
+
+#: inc/template-tags.php:754
+msgid "Popular"
+msgstr "Popüler"
+
+#: inc/template-tags.php:614 inc/template-tags.php:647
+msgid "0"
+msgstr ""
+
+#: inc/template-tags.php:576
+msgid "Search for:"
+msgstr "Ara:"
+
+#: inc/template-tags.php:571
+msgid "search again"
+msgstr "yeniden ara"
+
+#: inc/template-tags.php:133
+msgid "Error 404"
+msgstr "Hata 404"
+
+#: inc/template-tags.php:96
+msgid "Archive by category"
+msgstr "Kategorilere göre arşiv"
+
+#: inc/template-tags.php:91 inc/template-tags.php:94
+msgid "Home"
+msgstr "Ana Sayfa"
+
+#. translators: %1$s %2$s: search
+#: inc/template-tags.php:54
+msgid "Search results for"
+msgstr "Arama sonuçları"
+
+#. translators: %1$s: 404
+#: inc/template-tags.php:47
+msgid "404"
+msgstr "404"
+
+#. translators: %1$s: 404
+#: inc/template-tags.php:47
+msgid "%1$s "
+msgstr "%1$s "
+
+#. translators: %1$s %2$s: WooCommerce
+#: inc/template-tags.php:37
+msgid "Shop"
+msgstr "Mağaza"
+
+#. translators: %1$s %2$s: tag
+#: inc/template-tags.php:34
+msgid "Tag"
+msgstr "Etiket"
+
+#. translators: %1$s %2$s: category
+#: inc/template-tags.php:31
+msgid "Category"
+msgstr "Kategori"
+
+#. translators: %1$s %2$s: author
+#: inc/template-tags.php:28
+msgid "All posts by"
+msgstr "Tüm yazılar"
+
+#. translators: %1$s %2$s: date
+#. translators: %1$s %2$s: month
+#. translators: %1$s %2$s: year
+#: inc/template-tags.php:19 inc/template-tags.php:22 inc/template-tags.php:25
+msgid "Archives"
+msgstr "Arşivler"
+
+#. translators: %1$s %2$s: date
+#. translators: %1$s %2$s: month
+#. translators: %1$s %2$s: year
+#. translators: %1$s %2$s: author
+#. translators: %1$s %2$s: category
+#. translators: %1$s %2$s: tag
+#. translators: %1$s %2$s: WooCommerce
+#. translators: %1$s %2$s: search
+#: inc/template-tags.php:19 inc/template-tags.php:22 inc/template-tags.php:25
+#: inc/template-tags.php:28 inc/template-tags.php:31 inc/template-tags.php:34
+#: inc/template-tags.php:37 inc/template-tags.php:54
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: inc/extras.php:881
+msgid "fab fa-tiktok"
+msgstr "fab fa-tiktok"
+
+#: inc/extras.php:876
+msgid "fab fa-twitter"
+msgstr "fab fa-twitter"
+
+#: inc/extras.php:871
+msgid "fab fa-instagram"
+msgstr "fab fa-instagram"
+
+#: inc/extras.php:867 inc/extras.php:872 inc/extras.php:877 inc/extras.php:882
+msgid "#"
+msgstr "#"
+
+#: inc/extras.php:866
+msgid "fab fa-facebook-f"
+msgstr "fab fa-facebook-f"
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/extras.php:814
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr "Düzenle <span class=\"screen-reader-text\">%s</span>"
+
+#: inc/extras.php:689 single.php:67
+msgid "Read More"
+msgstr "Devamını Oku"
+
+#: inc/extras.php:418 inc/extras.php:471
+msgid "Article Label"
+msgstr "Makale Etiketi"
+
+#: inc/extras.php:260
+msgid "<a href=\"#\">Desert Themes</a>"
+msgstr "<a href=\"#\">Desert Themes</a>"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:546
+msgid "Text Transform"
+msgstr "Metin Dönüştürme"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:492
+msgid "Font Weight"
+msgstr "Yazı Tipi Kalınlığı"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:369
+msgid "Font Size"
+msgstr "Yazı Tipi Boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:272
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:577
+msgid "Line Through"
+msgstr "Üstü Çizili"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:271
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:576
+msgid "Overline"
+msgstr "Üst Çizgi"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:270
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:575
+msgid "Underline"
+msgstr "Altı Çizili"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:264
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:570
+msgid "Text Decoration"
+msgstr "Metin Süsleme"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:247
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:553
+msgid "Capitalize"
+msgstr "Baş Harfleri Büyük"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:246
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:552
+msgid "Lowercase"
+msgstr "Küçük Harf"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:245
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:551
+msgid "Uppercase"
+msgstr "Büyük Harf"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:239
+msgid "Transform"
+msgstr "Dönüştür"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:223
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:529
+msgid "oblique"
+msgstr "eğik"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:222
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:528
+msgid "Italic"
+msgstr "İtalik"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:221
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:527
+msgid "Normal"
+msgstr "Normal"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:220
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:269
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:496
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:526
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:574
+msgid "Inherit"
+msgstr "Miras Al"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:215
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:522
+msgid "Font Style"
+msgstr "Yazı Tipi Stili"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:198
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:505
+msgid "Black: 900"
+msgstr "Siyah: 900"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:197
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:504
+msgid "Extra Bold: 800"
+msgstr "Ekstra Kalın: 800"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:196
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:503
+msgid "Bold: 700"
+msgstr "Kalın: 700"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:195
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:502
+msgid "Semibold: 600"
+msgstr "Orta kalınlıkta: 600"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:194
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:501
+msgid "Medium: 500"
+msgstr "Orta: 500"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:193
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:500
+msgid "Normal: 400"
+msgstr "Normal: 400"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:192
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:499
+msgid "Book: 300"
+msgstr "Kitap: 300"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:191
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:498
+msgid "Light: 200"
+msgstr "Hafif: 200"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:190
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:497
+msgid "Thin: 100"
+msgstr "İnce: 100"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:184
+msgid "Weight"
+msgstr "Ağırlık"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:145
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:454
+msgid "Letter Spacing"
+msgstr "Harf aralığı"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:103
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:409
+msgid "Line Height"
+msgstr "Satır yüksekliği"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:62
+msgid "Size"
+msgstr "Boyut"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:38
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:345
+msgid "Font Family"
+msgstr "Yazı tipi ailesi"
+
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:87
+msgid "Top Tags"
+msgstr "En üst etiketler"
+
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:70
+msgid "Display Top Tags on"
+msgstr "En üst etiketleri görüntüle"
+
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:31
+msgid "Top Tags Setting"
+msgstr "En üst etiket ayarı"
+
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:9
+msgid "Top Tags Section"
+msgstr "En üst etiket bölümü"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1307
+msgid "Colors"
+msgstr "Renkler"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1273
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:43
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:189
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:244
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:349
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:550
+msgid "Default"
+msgstr "Varsayılan"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1227
+msgid "Classic"
+msgstr "Klasik"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1225
+msgid "Grid"
+msgstr "Izgara"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1224
+msgid "List"
+msgstr "Liste"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1219
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1268
+msgid "Select Type"
+msgstr "Tür seçin"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1177
+msgid "Read More Label"
+msgstr "Daha fazlasını oku etiketi"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1167
+msgid "Continue reading"
+msgstr "Okumaya devam et"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1158
+msgid "Style 2"
+msgstr "Stil 2"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1157
+msgid "Style 1"
+msgstr "Stil 1"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1152
+msgid "Select Read More Type"
+msgstr "Daha fazlasını oku türünü seçin"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1112
+msgid "Hide/Show Social Share?"
+msgstr "Sosyal paylaşımı gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1072
+msgid "Hide/Show Reading Time?"
+msgstr "Okuma süresini gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:993
+msgid "Hide/Show Tag?"
+msgstr "Etiketi gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:942
+msgid "Read more"
+msgstr "Daha fazla oku"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:820
+msgid "Blog Options"
+msgstr "Blog Seçenekleri"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:678
+msgid "Options"
+msgstr "Seçenekler"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:418
+msgid "Content Font Size"
+msgstr "İçerik Yazı Tipi Boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:380
+msgid "Title Font Size"
+msgstr "Başlık Yazı Tipi Boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:342
+msgid "NavXT Plugin"
+msgstr "NavXT Eklentisi"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:341
+msgid "Rank Math Plugin"
+msgstr "Rank Math Eklentisi"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:340
+msgid "Yoast Plugin"
+msgstr "Yoast Eklentisi"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:339
+msgid "Theme Default 2"
+msgstr "Tema Varsayılanı 2"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:338
+msgid "Theme Default 1"
+msgstr "Tema Varsayılanı 1"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:312
+msgid "Content"
+msgstr "İçerik"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:292
+msgid "Hide / Show Section"
+msgstr "Bölümü Gizle / Göster"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:273
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:253
+msgid "Site Breadcrumb"
+msgstr "Site Kırıntısı"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:243
+msgid "Dark"
+msgstr "Karanlık"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:242
+msgid "Light"
+msgstr "Açık"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:198
+msgid "Light/Dark Style"
+msgstr "Açık/Karanlık Stil"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:174
+msgid "WooCommerce Products"
+msgstr "WooCommerce Ürünleri"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:149
+msgid "Search Result"
+msgstr "Arama Sonuçları"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:71
+msgid "Hide / Show Preloader"
+msgstr "Ön Yükleyiciyi Gizle / Göster"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:51
+msgid "Site Preloader"
+msgstr "Site Ön Yükleyici"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:27
+msgid "General Options"
+msgstr "Genel Seçenekler"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:16
+msgid "Header Image"
+msgstr "Başlık Görseli"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:7
+msgid "Theme Options"
+msgstr "Tema Seçenekleri"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:557
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1340
+msgid "Background Image"
+msgstr "Arka Plan Görseli"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:540
+msgid "Background"
+msgstr "Arka Plan"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:350
+msgid "Slider Content Right"
+msgstr "Sağda Kaydırıcı İçeriği"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:317
+msgid "Number of Slides"
+msgstr "Kaydırma Sayısı"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:297
+msgid "Hide/Show Views?"
+msgstr "Görünümleri Gizle/Göster?"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:277
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1053
+msgid "Hide/Show Comment?"
+msgstr "Yorumları Gizle/Göster?"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:158
+msgid "Extra Large"
+msgstr "Çok Büyük"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:157
+msgid "Medium"
+msgstr "Orta"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:156
+msgid "Large"
+msgstr "Büyük"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:151
+msgid "Slider Size"
+msgstr "Kaydırıcı Boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:125
+msgid "Display Slider on"
+msgstr "Kaydırıcıyı Göster"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:106
+msgid "Slider Content Left"
+msgstr "Kaydırıcı İçeriği Sol"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:77
+msgid "Slider Position"
+msgstr "Kaydırıcı Konumu"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:38
+msgid "Slider Setting"
+msgstr "Kaydırıcı Ayarı"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:16
+msgid "Slider Section"
+msgstr "Kaydırıcı Bölümü"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:10
+msgid "Theme Frontpage"
+msgstr "Tema Anasayfası"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:135
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:157
+msgid "Single Page"
+msgstr "Tek Sayfa"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:70
+msgid "Oops, the page you are looking for does not exist."
+msgstr "Üzgünüz, aradığınız sayfa mevcut değil."
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:50
+msgid "404 Not Found"
+msgstr "404 Bulunamadı"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:10
+msgid "Theme Prebuilt Pages"
+msgstr "Tema Önceden Oluşturulmuş Sayfaları"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:252
+msgid "Number of Other Story"
+msgstr "Diğer Hikayelerin Sayısı"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:232
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1093
+msgid "Hide/Show Content?"
+msgstr "İçeriği Gizle/Göster?"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:212
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:257
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:468
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1033
+msgid "Hide/Show Date?"
+msgstr "Tarihi Gizle/Göster?"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:192
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:237
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:488
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1013
+msgid "Hide/Show Author?"
+msgstr "Yazarı Gizle/Göster?"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:172
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:217
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:448
+msgid "Hide/Show Category?"
+msgstr "Kategoriyi Gizle/Göster?"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:152
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:197
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:428
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:973
+msgid "Hide/Show Title?"
+msgstr "Başlığı Gizle/Göster?"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:114
+msgid "Other Story Content"
+msgstr "Diğer Hikaye İçeriği"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:81
+msgid "Other Story"
+msgstr "Diğer Hikaye"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:72
+msgid "Other Story Content Head"
+msgstr "Diğer Hikaye İçeriği Başlık"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:31
+msgid "Other Story Setting"
+msgstr "Diğer Hikaye Ayarı"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:9
+msgid "Other Story Section"
+msgstr "Diğer Hikaye Bölümü"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:180
+msgid "After Section"
+msgstr "Bölüm Sonrası"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:158
+msgid "Before Section"
+msgstr "Bölüm Öncesi"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:135
+msgid "Before / After Content"
+msgstr "İçerik Öncesi / Sonrası"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:773
+msgid "Button Link"
+msgstr "Düğme Bağlantısı"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:713
+msgid "Button"
+msgstr "Düğme"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:674
+msgid "Site Search"
+msgstr "Site Araması"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:630
+msgid "WooCommerce Cart"
+msgstr "WooCommerce Sepeti"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:478
+msgid "Chicago 12, Melborne City, USA"
+msgstr "Chicago 12, Melborne Şehri, ABD"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:432
+msgid "Address"
+msgstr "Adres"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:391
+msgid "My Account"
+msgstr "Hesabım"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:368
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:91
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:132
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:177
+#: inc/widgets/popular-post.php:119 inc/widgets/widgets-init.php:399
+msgid "Select Category"
+msgstr "Kategori Seçin"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:338
+msgid "<i class=\"fas fa-fire-alt\"></i> Trending News:"
+msgstr "<i class=\"fas fa-fire-alt\"></i> Trend Haberler:"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:309
+msgid "Left Text"
+msgstr "Sol Metin"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:288
+msgid "WordPress"
+msgstr "WordPress"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:287
+msgid "Theme Default"
+msgstr "Tema Varsayılanı"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:282
+msgid "Date Display Type"
+msgstr "Tarih Görüntüleme Türü"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:242
+msgid "Date"
+msgstr "Tarih"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:201
+msgid "Global Setting"
+msgstr "Genel Ayar"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:180
+msgid "Top Header"
+msgstr "Üst Başlık"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:125
+msgid "Site Tagline Size"
+msgstr "Site Slogan Boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:84
+msgid "Site Title Size"
+msgstr "Site Başlık Boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:42
+msgid "Logo Size"
+msgstr "Logo Boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:23
+msgid "Site Identity"
+msgstr "Site Kimliği"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:12
+msgid "Header Options"
+msgstr "Başlık Seçenekleri"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:246
+msgid "Scroller text"
+msgstr "Kaydırıcı metni"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:206
+msgid "Top Scroller"
+msgstr "Üst Kaydırıcı"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:181
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:531
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:571
+msgid "Social Icons"
+msgstr "Sosyal Simgeler"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:160
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:220
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:261
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:328
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:410
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:450
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:550
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:649
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:691
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:732
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:842
+msgid "Hide/Show ?"
+msgstr "Gizle/Göster ?"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:141
+msgid "Social"
+msgstr "Sosyal"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:107
+msgid "Copyright &copy; [current_year] [site_title] | Powered by [theme_author]"
+msgstr "Telif Hakkı &copy; [current_year] [site_title] | [theme_author] tarafından güçlendirilmiştir"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:100
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:120
+msgid "Copyright"
+msgstr "Telif Hakkı"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:81
+msgid "Footer Copright"
+msgstr "Alt Bilgi Telif Hakkı"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:69
+msgid "4 Column"
+msgstr "4 Sütun"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:68
+msgid "3 Column"
+msgstr "3 Sütun"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:67
+msgid "2 Column"
+msgstr "2 Sütun"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:66
+msgid "1 Column"
+msgstr "1 Sütun"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:96
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:130
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:75
+msgid "Front Page"
+msgstr "Ön Sayfa"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:50
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:50
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:57
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:50
+msgid "Hide/Show?"
+msgstr "Gizle/Göster?"
+
+#: inc/customizer/customizer-plugin-notice/newsmash-notify-plugin.php:20
+msgid "Activate"
+msgstr "Etkinleştir"
+
+#: inc/customizer/customizer-plugin-notice/newsmash-customizer-notify.php:112
+msgid "Activating"
+msgstr "Etkinleştiriliyor"
+
+#: inc/customizer/controls/code/editor/customizer-page-editor.php:24
+msgid "Save and close"
+msgstr "Kaydet ve kapat"
+
+#: inc/customizer/controls/code/editor/class/class-newsmash-page-editor.php:76
+msgid "(Edit)"
+msgstr "(Düzenle)"
+
+#: inc/customizer/controls/code/editor/class/class-newsmash-page-editor.php:60
+msgid "About background"
+msgstr "Hakkında arka planı"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:941
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:974
+msgid "Add Icon"
+msgstr "Simge Ekle"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:936
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:966
+msgid "Remove Icon"
+msgstr "Simgeyi Kaldır"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:919
+msgid "Social icons"
+msgstr "Sosyal simgeler"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:911
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:65
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:273
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:578
+msgid "None"
+msgstr "Hiçbiri"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:906
+msgid "Image type"
+msgstr "Resim türü"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:896
+msgid "Video"
+msgstr "Video"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:876
+msgid "Center"
+msgstr "Orta"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:872
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:83
+msgid "Right"
+msgstr "Sağ"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:868
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:82
+msgid "Left"
+msgstr "Sol"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:853
+msgid "Image 2"
+msgstr "Resim 2"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:824
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:892
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:910
+#: inc/extras.php:409 inc/extras.php:452
+msgid "Image"
+msgstr "Resim"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:788
+msgid "Note: Some icons may not be displayed here. You can see the full list of icons at %1$s."
+msgstr "Not: Bazı simgeler burada görüntülenmeyebilir. Tüm simgelerin tam listesini %1$s adresinde görebilirsiniz."
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:772
+msgid "Open link in new tab:"
+msgstr "Bağlantıyı yeni sekmede aç:"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:735
+msgid "Delete field"
+msgstr "Alanı sil"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:543
+msgid "Delete %s"
+msgstr "%s Sil"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:527
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:724
+msgid "Designation"
+msgstr "Tanımlama"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:519
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:715
+msgid "Shortcode"
+msgstr "Kısa kod"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:509
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:580
+msgid "Color"
+msgstr "Renk"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:479
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:698
+msgid "Video Url"
+msgstr "Video URL'si"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:465
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:667
+msgid "link 3"
+msgstr "bağlantı 3"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:456
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:659
+msgid "link"
+msgstr "bağlantı"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:447
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:685
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:933
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:955
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:508
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:122
+msgid "Link"
+msgstr "Bağlantı"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:436
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:675
+msgid "Button Text"
+msgstr "Düğme Metni"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:419
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:643
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:753
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:101
+msgid "Button Label"
+msgstr "Düğme Etiketi"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:412
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:636
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:80
+msgid "Description"
+msgstr "Açıklama"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:372
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:596
+msgid "Subtitle"
+msgstr "Alt Başlık"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:48
+msgid "Customizer Repeater"
+msgstr "Özelleştirici Tekrarlayıcı"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:43
+msgid "Add new field"
+msgstr "Yeni alan ekle"
+
+#: inc/class-wp-bootstrap-navwalker.php:365
+msgid "Add a menu"
+msgstr "Menü ekle"
+
+#: header.php:21
+msgid "Skip to content"
+msgstr "İçeriğe atla"
+
+#: functions.php:45
+msgid "Primary Menu"
+msgstr "Birincil Menü"
+
+#: comments.php:76
+msgid "Comments are closed."
+msgstr "Yorumlar kapalı."
+
+#: comments.php:44 comments.php:64
+msgid "Newer Comments"
+msgstr "Yeni Yorumlar"
+
+#: comments.php:43 comments.php:63
+msgid "Older Comments"
+msgstr "Eski Yorumlar"
+
+#: comments.php:40 comments.php:61
+msgid "Comment navigation"
+msgstr "Yorum gezintisi"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:364
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:588
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:349
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:489
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:51
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:92
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:60
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:257
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:98
+#: inc/widgets/posts-slider.php:119
+msgid "Title"
+msgstr "Başlık"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:789
+msgid "http://fontawesome.io/icons/"
+msgstr "http://fontawesome.io/icons/"
+
+#: inc/template-tags.php:765
+msgid "popular-tab"
+msgstr "popular-tab"
+
+#: inc/template-tags.php:798
+msgid "recent-tab"
+msgstr "recent-tab"
+
+#: template-parts/site-header.php:41 template-parts/site-header.php:53
+msgid "is--sticky"
+msgstr "is--sticky"
+
+#: woocommerce/cart/mini-cart.php:68 woocommerce/cart/mini-cart.php:154
+msgid "View Cart"
+msgstr "Sepeti görüntüle"
+
+#. Translators: %1$s: <a> tag. %2$s: </a>.
+#: template-parts/content-author.php:25
+msgid "You haven&rsquo;t entered your Biographical Information yet. %1$sEdit your Profile%2$s now."
+msgstr "Biyografik bilgilerinizi henüz girmediniz. %1$sProfilinizi%2$s şimdi düzenleyin."
+
+#: inc/widgets/widgets-init.php:197
+msgid "Choose Image"
+msgstr "Görsel seç"
+
+#: inc/widgets/widgets-init.php:196
+msgid "Select Image"
+msgstr "Görsel seç"
+
+#: inc/widgets/posts-slider.php:25
+msgid "DT : Posts Slider"
+msgstr "DT : Yazı slayt gösterisi aracı"
+
+#: inc/widgets/posts-slider.php:21
+msgid "Displays posts slider from selected category."
+msgstr "Seçilen kategoriden yazı slayt gösterisi aracı görüntüler."
+
+#: inc/widgets/popular-post.php:24
+msgid "DT: Popular Posts"
+msgstr "DT: Beğenilen yazılar"
+
+#: inc/template-tags.php:577
+msgid "search Here"
+msgstr "burada ara"
+
+#: inc/extras.php:414 inc/extras.php:464
+msgid "Remove Image"
+msgstr "Görseli kaldır"
+
+#: inc/extras.php:413 inc/extras.php:463
+msgid "Add Image"
+msgstr "Görsel ekle"
+
+#: inc/extras.php:364
+msgid "View all posts in %s"
+msgstr "%s içindeki tüm yazıları görüntüle"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:307
+msgid "Headings (H1-H6) Typography"
+msgstr "Başlıklar (H1-H6) yazı görünümü"
+
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:19
+msgid "Body Typography"
+msgstr "Gövde yazı görünümü"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1274
+msgid "Next / Preview"
+msgstr "Sonraki / Ön izleme"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1249
+msgid "Post Pagination"
+msgstr "Yazı sayfalama"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1226
+msgid "Minimal"
+msgstr "Asgari"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1200
+msgid "Archive Layout"
+msgstr "Arşiv yerleşimi"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:1132
+msgid "Hide/Show Post Format Icon?"
+msgstr "Yazı biçimi simgesini gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:953
+msgid "Read More Button Text"
+msgstr "Daha fazlasını oku düğme metni"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:933
+msgid "Enable Read More Button"
+msgstr "Daha fazlasını oku düğmesini etkinleştir"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:912
+msgid "Excerpt More"
+msgstr "Daha fazla özeti"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:883
+msgid "Excerpt Length"
+msgstr "Özet uzunluğu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:863
+msgid "Enable Excerpt"
+msgstr "Özeti etkinleştir"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:842
+msgid "Post Excerpt"
+msgstr "Yazı özeti"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:787
+msgid "Widget Title Font Size"
+msgstr "Bileşen başlığı yazı tipi boyutu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:730
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:750
+msgid "Sticky Sidebar"
+msgstr "Sabit kenar çubuğu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:700
+msgid "Sidebar Width"
+msgstr "Sabit kenar çubuğu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:651
+msgid "WooCommerce Page Sidebar Option"
+msgstr "WooCommerce sayfa kenar çubuğu seçeneği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:624
+msgid "Search Page Sidebar Option"
+msgstr "Arama sayfası kenar çubuğu seçeneği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:598
+msgid "Blog Page Sidebar Option"
+msgstr "Blog sayfası kenar çubuğu seçeneği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:571
+msgid "Single Page Sidebar Option"
+msgstr "Tekil sayfa kenar çubuğu seçeneği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:544
+msgid "Archive Page Sidebar Option"
+msgstr "Arşiv sayfası kenar çubuğu seçeneği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:518
+msgid "Default Page Sidebar Option"
+msgstr "Varsayılan sayfa kenar çubuğu seçeneği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:499
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:525
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:551
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:578
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:605
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:631
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:658
+msgid "No Sidebar"
+msgstr "Kenar çubuğu yok"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:498
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:524
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:550
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:577
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:604
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:630
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:657
+msgid "Right Sidebar"
+msgstr "Sağ kenar çubuğu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:497
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:523
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:549
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:576
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:603
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:629
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:656
+msgid "Left Sidebar"
+msgstr "Sol kenar çubuğu"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:492
+msgid "Frontpage Sidebar Option"
+msgstr "Ön sayfa kenar çubuğu seçeneği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:473
+msgid "Sidebar Layout"
+msgstr "Kenar çubuğu düzeni"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:454
+msgid "Sidebar Options"
+msgstr "Kenar çubuğu seçenekleri"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:361
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:768
+#: inc/customizer/customizer-settings/newsmash-typography-customize-setting.php:8
+msgid "Typography"
+msgstr "Yazı görünümü"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:333
+msgid "You need to install and activate the respected plugin to show their Breadcrumb. Otherwise, your default theme Breadcrumb will appear. If you see error in search console, then we recommend to use plugin Breadcrumb."
+msgstr "Kırıntı yolunu göstermek için ilgili eklentiyi kurup etkinleştirmeniz gerekir. Aksi takdirde, varsayılan tema kırıntısı görünecektir. Arama konsolunda hata görürseniz, eklenti kırıntısını kullanmanızı öneririz."
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:332
+msgid "Select Breadcrumb Type"
+msgstr "Kırıntı türünü seçin"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:237
+msgid "Select Light or  Dark Mode ?"
+msgstr "Açık veya karanlık kipi seçin?"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:217
+msgid "Hide / Show Light & Dark Mode Switcher"
+msgstr "Açık ve karanlık kip anahtarını gizle / göster"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:173
+msgid "Posts"
+msgstr "Yazılar"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:168
+msgid "Search Result Page will Show ?"
+msgstr "Arama sonuç sayfası gösterecek mi?"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:116
+msgid "Container Width"
+msgstr "Kapsayıcı genişliği"
+
+#: inc/customizer/customizer-settings/newsmash-theme-customize-setting.php:96
+msgid "Site Container"
+msgstr "Site kapsayıcısı"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:508
+msgid "Number of Post in Tab"
+msgstr "Sekmedeki yazı sayısı"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:409
+msgid "Posts to be shown on Right"
+msgstr "Sağda gösterilecek yazılar"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:408
+msgid "Select Category For Right"
+msgstr "Sağ için kategori seçin"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:390
+msgid "Posts to be shown on Left"
+msgstr "Solda gösterilecek yazılar"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:389
+msgid "Select Category For Left"
+msgstr "Sol için kategori seçin"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:369
+msgid "Hide/Show Tab Post?"
+msgstr "Sekme yazılarını gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:178
+msgid "Posts to be shown on slider section"
+msgstr "Kaydırıcı bölümünde gösterilecek yazılar"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:247
+msgid "Related Posts"
+msgstr "Benzer yazılar"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:238
+msgid "Hide/Show Related Post?"
+msgstr "İlgili yazıları gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:218
+msgid "Related Post"
+msgstr "İlişkili yazı"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:197
+msgid "Hide/Show Single Post Navigation?"
+msgstr "Tekil yazı dolaşımını gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:177
+msgid "Hide/Show Single Post Author?"
+msgstr "Tekil yazı yazarını gizle/göster?"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:90
+msgid "Go Back Home"
+msgstr "Ana sayfaya dön"
+
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:19
+#: inc/customizer/customizer-settings/newsmash-prebuilt-page-customize-setting.php:41
+msgid "404 Page"
+msgstr "404 Sayfası"
+
+#: inc/customizer/customizer-settings/newsmash-other-story-customize-setting.php:133
+msgid "Posts to be shown on Other Story section"
+msgstr "Diğer hikaye bölümünde gösterilecek yazılar"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:92
+msgid "Posts to be shown on latest_post section"
+msgstr "En son yazı bölümünde gösterilecek yazılar"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:73
+msgid "Latest Post Content"
+msgstr "Son Yazı İçeriği"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:40
+msgid "Latest Post"
+msgstr "Son yazı"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:31
+msgid "Latest Post Head"
+msgstr "Son Yazı Başlığı"
+
+#: inc/customizer/customizer-settings/newsmash-latest-post-customize-setting.php:9
+msgid "Latest Post Section"
+msgstr "Son Yazı Bölümü"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:825
+msgid "Sticky Header"
+msgstr "Sabit başlık"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:806
+msgid "Header Sticky"
+msgstr "Sabit üst kısım"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:793
+msgid "Open in New Tab ?"
+msgstr "Yeni sekmede aç?"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:742
+msgid "Get Started"
+msgstr "Başlayın"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:608
+msgid "Navigation Bar"
+msgstr "Gezinme çubuğu"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:369
+msgid "Posts Title to be shown on Header Text"
+msgstr "Başlık metninde gösterilecek yazı başlıkları"
+
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:166
+msgid "Enable Hidden Title (h1 missing SEO issue)"
+msgstr "Gizli başlığı etkinleştir (h1 eksik SEO sorunu)"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:236
+msgid "Back to Top"
+msgstr "Başa dön"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:225
+msgid "Hide / Show Scroller"
+msgstr "Kaydırıcıyı göster / gizle"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:60
+msgid "Select Widget Column"
+msgstr "Bir bileşen sütunu seçin"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:20
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:39
+msgid "Footer Widget"
+msgstr "Alt kısım bileşeni"
+
+#: inc/customizer/customizer-settings/newsmash-footer-customize-setting.php:10
+msgid "Footer Options"
+msgstr "Alt kısım seçenekleri"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:98
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:132
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:77
+msgid "Front & Post Page"
+msgstr "Ön sayfa ve yazı sayfası"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:97
+#: inc/customizer/customizer-settings/newsmash-slider-customize-setting.php:131
+#: inc/customizer/customizer-settings/newsmash-top-tags-customize-setting.php:76
+msgid "Post Page"
+msgstr "Yazı sayfası"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:91
+msgid "Display Featured Link (Post Category) on"
+msgstr "Öne çıkarılmış bağlantıyı (yazı kategorisi) şurada göster"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:72
+msgid "Featured Link Content"
+msgstr "Öne çıkarılmış bağlantı içeriği"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:31
+msgid "Featured Link Setting"
+msgstr "Öne çıkarılmış bağlantı ayarı"
+
+#: inc/customizer/customizer-settings/newsmash-featured-link-customize-setting.php:9
+msgid "Featured Link Section"
+msgstr "Öne çıkarılmış bağlantı bölümü"
+
+#: inc/customizer/customizer-plugin-notice/newsmash-notify-plugin.php:21
+msgid "Deactivate"
+msgstr "Etkisizleştir"
+
+#: inc/customizer/customizer-plugin-notice/newsmash-notify-plugin.php:19
+msgid "Install and Activate"
+msgstr "Yükle ve etkinleştir"
+
+#: inc/customizer/customizer-plugin-notice/newsmash-notify-plugin.php:18
+msgid "Recommended Plugin"
+msgstr "Önerilen eklenti"
+
+#: inc/customizer/customizer-plugin-notice/newsmash-notify-plugin.php:17
+msgid "Recommended Actions"
+msgstr "Önerilen eylemler"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:888
+msgid "Background Type"
+msgstr "Arka plan türü"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:864
+msgid "Slide Align"
+msgstr "Slayt hizalama"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:827
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:856
+msgid "Upload Image"
+msgstr "Resim yükle"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:783
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:909
+#: inc/customizer/customizer-settings/newsmash-header-customize-setting.php:468
+msgid "Icon"
+msgstr "Simge"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:651
+msgid "Button Label Second"
+msgstr "İkinci düğme etiketi"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:427
+msgid "Button Label second"
+msgstr "İkinci düğme etiketi"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:404
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:628
+msgid "Subtitle 5"
+msgstr "Alt başlık 5"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:396
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:620
+msgid "Subtitle 4"
+msgstr "Alt başlık 4"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:388
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:612
+msgid "Subtitle 3"
+msgstr "Alt başlık 3"
+
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:380
+#: inc/customizer/controls/code/customizer-repeater/class/customizer-repeater-control.php:604
+msgid "Subtitle 2"
+msgstr "Alt başlık 2"
+
+#: inc/sidebar.php:36
+msgid "The Footer Widget Area"
+msgstr "Alt kısım bileşen alanı"
+
+#: inc/sidebar.php:24
+msgid "The Primary Widget Area"
+msgstr "Birincil bileşen alanı"
+
+#: inc/sidebar.php:22
+msgid "Sidebar Widget Area"
+msgstr "Kenar çubuğu bileşen alanı"
+
+#: inc/sidebar.php:13
+msgid "This Widget area for WooCommerce Widget"
+msgstr "WooCommerce bileşeni için bu bileşen alanı"
+
+#: inc/sidebar.php:11
+msgid "WooCommerce Widget Area"
+msgstr "WooCommerce bileşen alanı"
+
+#: inc/sidebar.php:34
+msgid "Footer  "
+msgstr "Alt kısım  "
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://desertthemes.com/themes/newsmash-free/"
+msgstr "https://desertthemes.com/themes/newsmash-free/"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://desertthemes.com/"
+msgstr "https://desertthemes.com/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "DesertThemes"
+msgstr "DesertThemes"
